@@ -121,7 +121,7 @@ function lista(a){return a.length>1?a.slice(0,-1).join(', ')+' e '+a[a.length-1]
 function buildMsg(){
   var msg='',parts=[],nome=(($('#simNome')||{}).value||'').trim(),extra=(($('#simTxt')||{}).value||'').trim();
   if(sel.quero)parts.push(lista(sel.quero));
-  if(sel.pessoas)parts.push('somos '+sel.pessoas[0].toLowerCase());
+  if(sel.pessoas){var p=sel.pessoas[0].toLowerCase();parts.push(p==='1 pessoa'?'é só para mim (1 pessoa)':'somos '+p)}
   if(sel.quando)parts.push('para '+sel.quando[0].toLowerCase());
   var cidade=(($('#simCidade')||{}).value||'').trim();
   if(parts.length||nome||extra||cidade){
