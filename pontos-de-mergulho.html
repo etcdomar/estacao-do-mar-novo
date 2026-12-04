@@ -4,21 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pontos de mergulho | Estação do Mar</title>
-<meta name="description" content="Pontos de mergulho da Estação do Mar: Laje de Santos, Museu Subaquático e Ilha do Mato. Mapa esquemático interativo.">
+<meta name="description" content="Mapa dos pontos de mergulho da Estação do Mar no Guarujá: Praia do Guaiúba, Museu Subaquático, Ilha do Mato, Praia do Moisés e Laje de Santos.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://www.estacaodomar.com.br/">
 <meta name="theme-color" content="#02131c">
 <meta name="geo.region" content="BR-SP"><meta name="geo.placename" content="Guarujá"><meta name="geo.position" content="-24.0151487;-46.2854041"><meta name="ICBM" content="-24.0151487, -46.2854041">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Estação do Mar">
-<meta property="og:title" content="Pontos de mergulho | Estação do Mar"><meta property="og:description" content="Pontos de mergulho da Estação do Mar: Laje de Santos, Museu Subaquático e Ilha do Mato. Mapa esquemático interativo."><meta property="og:url" content="https://graficoscripto-cmyk.github.io/estacao-do-mar-v3/pontos-de-mergulho.html">
+<meta property="og:title" content="Pontos de mergulho | Estação do Mar"><meta property="og:description" content="Mapa dos pontos de mergulho da Estação do Mar no Guarujá: Praia do Guaiúba, Museu Subaquático, Ilha do Mato, Praia do Moisés e Laje de Santos."><meta property="og:url" content="https://graficoscripto-cmyk.github.io/estacao-do-mar-v3/reciclagem-de-mergulho.html">
 <meta property="og:image" content="https://graficoscripto-cmyk.github.io/estacao-do-mar-v3/assets/img/og-estacao-v3-1200x630.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Estação do Mar — Escola de Mergulho e Centro de Aventuras no Guarujá, SP">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Pontos de mergulho | Estação do Mar"><meta name="twitter:description" content="Pontos de mergulho da Estação do Mar: Laje de Santos, Museu Subaquático e Ilha do Mato. Mapa esquemático interativo."><meta name="twitter:image" content="https://graficoscripto-cmyk.github.io/estacao-do-mar-v3/assets/img/og-estacao-v3-1200x630.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Pontos de mergulho | Estação do Mar"><meta name="twitter:description" content="Mapa dos pontos de mergulho da Estação do Mar no Guarujá: Praia do Guaiúba, Museu Subaquático, Ilha do Mato, Praia do Moisés e Laje de Santos."><meta name="twitter:image" content="https://graficoscripto-cmyk.github.io/estacao-do-mar-v3/assets/img/og-estacao-v3-1200x630.jpg">
 <link rel="icon" sizes="192x192" href="assets/img/favicon-192.png" type="image/png"><link rel="shortcut icon" href="assets/img/favicon-32.png" type="image/png"><link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/unbounded-var.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/hanken-var.woff2" crossorigin>
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Pontos de mergulho | Estação do Mar","url":"https://graficoscripto-cmyk.github.io/estacao-do-mar-v3/pontos-de-mergulho.html","inLanguage":"pt-BR"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Estação do Mar","item":"https://graficoscripto-cmyk.github.io/estacao-do-mar-v3/"},{"@type":"ListItem","position":2,"name":"Pontos de mergulho"}]},{"@type":"WebPage","name":"Pontos de mergulho | Estação do Mar","url":"https://graficoscripto-cmyk.github.io/estacao-do-mar-v3/pontos-de-mergulho.html","isPartOf":{"@id":"https://www.estacaodomar.com.br/#website"},"about":{"@id":"https://www.estacaodomar.com.br/#business"},"inLanguage":"pt-BR"}]}</script>
 <link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 </head>
 <body>
 <!-- NAV -->
@@ -32,8 +33,8 @@
     <nav class="links" aria-label="Principal"><ul>
       <li class="has-sub"><a href="quem-somos.html">Quem somos</a><div class="sub"><a href="equipe.html">Nossa equipe</a><a href="clube-de-mergulho.html">Clube de mergulho</a><a href="suporte-a-pesquisa-marinha.html">Suporte à pesquisa marinha</a><a href="feedbacks-de-clientes.html">Feedbacks de clientes</a></div></li>
       <li class="has-sub"><a href="cursos.html">Cursos</a><div class="sub"><a href="open-water-diver.html">Open Water Diver</a><a href="cursos-avancados.html">Cursos avançados</a><a href="stress-rescue.html">Stress &amp; Rescue</a><a href="dive-guide.html">Dive Guide</a><a href="reciclagem-de-mergulho.html">Reciclagem de mergulho</a></div></li>
-      <li class="has-sub"><a href="pontos-de-mergulho.html">Pontos de mergulho</a><div class="sub"><a href="laje-de-santos.html">Laje de Santos</a><a href="museu-subaquatico.html">Museu Subaquático</a><a href="ilha-do-mato.html">Ilha do Mato</a></div></li>
-      <li class="has-sub"><a href="turismo-no-guaruja.html">Turismo no Guarujá</a><div class="sub"><a href="turismo-no-guaruja.html">Batismo de mergulho</a><a href="passeios-de-barco.html">Passeios de barco</a><a href="banana-boat.html">Banana boat</a><a href="pousada-canto-do-mar.html">Pousada Canto do Mar</a></div></li>
+      <li class="has-sub"><a href="pontos-de-mergulho.html">Pontos de mergulho</a><div class="sub"><div class="sub2"><a class="sub2__t" href="pontos-de-mergulho.html" aria-haspopup="true">Guarujá</a><div class="sub2__m"><a href="praia-do-guaiuba.html">Praia do Guaiúba</a><a href="museu-subaquatico.html">Museu Subaquático</a><a href="ilha-do-mato.html">Ilha do Mato</a><a href="praia-do-moises.html">Praia do Moisés</a></div></div><a href="laje-de-santos.html">Laje de Santos</a></div></li>
+      <li class="has-sub"><a href="turismo-no-guaruja.html">Turismo no Guarujá</a><div class="sub"><a href="batismo-de-mergulho.html">Batismo de mergulho</a><a href="passeios-de-barco.html">Passeios de barco</a><a href="banana-boat.html">Banana boat</a><a href="pousada-canto-do-mar.html">Pousada Canto do Mar</a></div></li>
       <li class="has-sub"><a href="viagens.html">Viagens</a><div class="sub"><a href="abrolhos.html">Abrolhos</a></div></li>
       <li><a href="loja-de-equipamentos.html">Loja de equipamentos</a></li>
       <li><a href="galeria-de-videos.html">Galeria de vídeos</a></li>
@@ -47,8 +48,8 @@
   <div class="menu__in"><div class="menu__grid">
     <div class="menu__g"><a href="quem-somos.html" data-m>Quem somos</a><div class="menu__sub"><a href="equipe.html" data-m>Nossa equipe</a><a href="clube-de-mergulho.html" data-m>Clube de mergulho</a><a href="suporte-a-pesquisa-marinha.html" data-m>Suporte à pesquisa marinha</a><a href="feedbacks-de-clientes.html" data-m>Feedbacks de clientes</a></div></div>
     <div class="menu__g"><a href="cursos.html" data-m>Cursos</a><div class="menu__sub"><a href="open-water-diver.html" data-m>Open Water Diver</a><a href="cursos-avancados.html" data-m>Cursos avançados</a><a href="stress-rescue.html" data-m>Stress &amp; Rescue</a><a href="dive-guide.html" data-m>Dive Guide</a><a href="reciclagem-de-mergulho.html" data-m>Reciclagem de mergulho</a></div></div>
-    <div class="menu__g"><a href="pontos-de-mergulho.html" data-m>Pontos de mergulho</a><div class="menu__sub"><a href="laje-de-santos.html" data-m>Laje de Santos</a><a href="museu-subaquatico.html" data-m>Museu Subaquático</a><a href="ilha-do-mato.html" data-m>Ilha do Mato</a></div></div>
-    <div class="menu__g"><a href="turismo-no-guaruja.html" data-m>Turismo no Guarujá</a><div class="menu__sub"><a href="passeios-de-barco.html" data-m>Passeios de barco</a><a href="banana-boat.html" data-m>Banana boat</a><a href="pousada-canto-do-mar.html" data-m>Pousada Canto do Mar</a></div></div>
+    <div class="menu__g"><a href="pontos-de-mergulho.html" data-m>Pontos de mergulho</a><div class="menu__sub"><a href="praia-do-guaiuba.html" data-m>Praia do Guaiúba</a><a href="museu-subaquatico.html" data-m>Museu Subaquático</a><a href="ilha-do-mato.html" data-m>Ilha do Mato</a><a href="praia-do-moises.html" data-m>Praia do Moisés</a><a href="laje-de-santos.html" data-m>Laje de Santos</a></div></div>
+    <div class="menu__g"><a href="turismo-no-guaruja.html" data-m>Turismo no Guarujá</a><div class="menu__sub"><a href="batismo-de-mergulho.html" data-m>Batismo de mergulho</a><a href="passeios-de-barco.html" data-m>Passeios de barco</a><a href="banana-boat.html" data-m>Banana boat</a><a href="pousada-canto-do-mar.html" data-m>Pousada Canto do Mar</a></div></div>
     <div class="menu__g"><a href="viagens.html" data-m>Viagens</a><div class="menu__sub"><a href="abrolhos.html" data-m>Abrolhos</a></div></div>
     <div class="menu__g"><a href="habilitacao-nautica.html" data-m>Outras aventuras</a><div class="menu__sub"><a href="habilitacao-nautica.html" data-m>Habilitação náutica</a><a href="rapel.html" data-m>Rapel</a><a href="escalada.html" data-m>Escalada</a></div></div>
     <div class="menu__g"><a href="loja-de-equipamentos.html" data-m>Loja de equipamentos</a></div>
@@ -58,41 +59,32 @@
   <div class="menu__foot"><img src="assets/img/selo-ssi-dive-center.webp" width="72" height="72" alt="SSI Dive Center — Official Partner" loading="lazy"><a class="btn btn--sun" data-wa href="https://wa.me/5513997692440?text=Ola%20Estacao%20do%20Mar,%20quero%20aventura!" target="_blank" rel="noopener">Reserve sua aventura agora</a></div></div>
 </div>
 <main id="topo">
-<section class="phero sec" aria-labelledby="h1"><div class="par" data-par><img src="assets/img/arch-diver-1500.webp" srcset="assets/img/arch-diver-800.webp 800w, assets/img/arch-diver-1500.webp 1500w" sizes="100vw" width="1500" height="1190" alt="" decoding="async" aria-hidden="true"></div><div class="shade"></div><div class="bubbles" data-bubbles="10"></div><div class="wrap phero__in"><nav class="crumbs" aria-label="Você está em"><a href="index.html">Início</a><span aria-hidden="true">›</span><span>Pontos de mergulho</span></nav><p class="eyebrow">Mapa esquemático</p><h1 class="h1" id="h1">Pontos de mergulho</h1><p class="lead">Laje de Santos, Museu Subaquático e Ilha do Mato.</p></div></section>
-<div class="wave" style="--prev:#02131c;--next:#02131c" aria-hidden="true"><div class="wave__t"><svg viewBox="0 0 1200 100" preserveAspectRatio="none"><path d="M0 50C150 0 450 0 600 50C750 100 1050 100 1200 50V100H0Z"/></svg><svg viewBox="0 0 1200 100" preserveAspectRatio="none"><path d="M0 50C150 0 450 0 600 50C750 100 1050 100 1200 50V100H0Z"/></svg></div><div class="wave__t"><svg viewBox="0 0 1200 100" preserveAspectRatio="none"><path d="M0 50C150 0 450 0 600 50C750 100 1050 100 1200 50V100H0Z"/></svg><svg viewBox="0 0 1200 100" preserveAspectRatio="none"><path d="M0 50C150 0 450 0 600 50C750 100 1050 100 1200 50V100H0Z"/></svg></div></div>
-<section class="sec pt" style="--top:#02131c"><div class="par" data-par><img src="assets/img/bg-wreck-1000.webp" width="1000" height="498" alt="" aria-hidden="true" loading="lazy" decoding="async" style="opacity:.3"></div><div class="shade"></div>
-<div class="wrap pt__grid">
-    <div><div class="sonar" id="sonar" role="group" aria-label="Mapa esquemático de pontos de mergulho, turismo e viagens"><div class="sonar__rings"></div><div class="sonar__cross"></div><div class="sonar__sweep"></div><div class="sonar__core"><img src="assets/img/logo-estacao.webp" width="46" height="46" alt="" loading="lazy"></div>
-    <button class="node" data-k="laje" data-g="Pontos de mergulho" data-n="Laje de Santos" data-h="laje-de-santos.html" style="--a:-65deg;--r:0.82;--dl:0s" aria-label="Laje de Santos" aria-pressed="false"><i></i></button>
-    <button class="node" data-k="museu" data-g="Pontos de mergulho" data-n="Museu Subaquático" data-h="museu-subaquatico.html" style="--a:20deg;--r:0.5;--dl:0.4s" aria-label="Museu Subaquático" aria-pressed="false"><i></i></button>
-    <button class="node" data-k="ilha" data-g="Pontos de mergulho" data-n="Ilha do Mato" data-h="ilha-do-mato.html" style="--a:100deg;--r:0.8;--dl:0.8s" aria-label="Ilha do Mato" aria-pressed="false"><i></i></button>
-    <button class="node node--o" data-k="passeios" data-g="Turismo no Guarujá" data-n="Passeios de barco" data-h="passeios-de-barco.html" style="--a:155deg;--r:0.42;--dl:1.2s" aria-label="Passeios de barco" aria-pressed="false"><i></i></button>
-    <button class="node node--o" data-k="banana" data-g="Turismo no Guarujá" data-n="Banana boat" data-h="banana-boat.html" style="--a:200deg;--r:0.86;--dl:1.6s" aria-label="Banana boat" aria-pressed="false"><i></i></button>
-    <button class="node node--o" data-k="pousada" data-g="Turismo no Guarujá" data-n="Pousada Canto do Mar" data-h="pousada-canto-do-mar.html" style="--a:250deg;--r:0.56;--dl:2s" aria-label="Pousada Canto do Mar" aria-pressed="false"><i></i></button>
-    <button class="node node--w" data-k="abrolhos" data-g="Viagens" data-n="Abrolhos" data-h="abrolhos.html" style="--a:-10deg;--r:0.92;--dl:0.2s" aria-label="Abrolhos" aria-pressed="false"><i></i></button>
-    <button class="node node--t" data-k="clube" data-g="Estação do Mar" data-n="Clube de mergulho" data-h="clube-de-mergulho.html" style="--a:62deg;--r:0.9;--dl:0.6s" aria-label="Clube de mergulho" aria-pressed="false"><i></i></button>
-    <button class="node node--t" data-k="feedbacks" data-g="Estação do Mar" data-n="Feedbacks de clientes" data-h="feedbacks-de-clientes.html" style="--a:-140deg;--r:0.7;--dl:1s" aria-label="Feedbacks de clientes" aria-pressed="false"><i></i></button>
-    <button class="node node--t" data-k="pesquisa" data-g="Estação do Mar" data-n="Suporte à pesquisa marinha" data-h="suporte-a-pesquisa-marinha.html" style="--a:128deg;--r:0.58;--dl:1.4s" aria-label="Suporte à pesquisa marinha" aria-pressed="false"><i></i></button>
-    <button class="node node--t" data-k="loja" data-g="Estação do Mar" data-n="Loja de equipamentos" data-h="loja-de-equipamentos.html" style="--a:330deg;--r:0.6;--dl:1.8s" aria-label="Loja de equipamentos" aria-pressed="false"><i></i></button>
-    <button class="node node--t" data-k="galeria" data-g="Estação do Mar" data-n="Galeria de vídeos" data-h="galeria-de-videos.html" style="--a:175deg;--r:0.7;--dl:2.2s" aria-label="Galeria de vídeos" aria-pressed="false"><i></i></button>
-    </div></div>
-    <div class="chips">
-      <div class="sechead" style="margin-bottom:0"><p class="eyebrow rv">Mapa esquemático</p><h2 class="h2" id="t-pontos" data-split>Escolha um ponto</h2></div>
-      <div><h3>Mergulho</h3><div><button class="cp" data-k="laje" data-g="Pontos de mergulho" data-n="Laje de Santos" data-h="laje-de-santos.html" aria-pressed="false">Laje de Santos</button><button class="cp" data-k="museu" data-g="Pontos de mergulho" data-n="Museu Subaquático" data-h="museu-subaquatico.html" aria-pressed="false">Museu Subaquático</button><button class="cp" data-k="ilha" data-g="Pontos de mergulho" data-n="Ilha do Mato" data-h="ilha-do-mato.html" aria-pressed="false">Ilha do Mato</button></div></div>
-      <div><h3>Turismo no Guarujá</h3><div><button class="cp" data-k="passeios" data-g="Turismo no Guarujá" data-n="Passeios de barco" data-h="passeios-de-barco.html" aria-pressed="false">Passeios de barco</button><button class="cp" data-k="banana" data-g="Turismo no Guarujá" data-n="Banana boat" data-h="banana-boat.html" aria-pressed="false">Banana boat</button><button class="cp" data-k="pousada" data-g="Turismo no Guarujá" data-n="Pousada Canto do Mar" data-h="pousada-canto-do-mar.html" aria-pressed="false">Pousada Canto do Mar</button></div></div>
-      <div><h3>Viagens</h3><div><button class="cp" data-k="abrolhos" data-g="Viagens" data-n="Abrolhos" data-h="abrolhos.html" aria-pressed="false">Abrolhos</button></div></div>
-      <div><h3>Estação do Mar</h3><div><button class="cp" data-k="clube" data-g="Estação do Mar" data-n="Clube de mergulho" data-h="clube-de-mergulho.html" aria-pressed="false">Clube de mergulho</button><button class="cp" data-k="feedbacks" data-g="Estação do Mar" data-n="Feedbacks de clientes" data-h="feedbacks-de-clientes.html" aria-pressed="false">Feedbacks de clientes</button><button class="cp" data-k="pesquisa" data-g="Estação do Mar" data-n="Suporte à pesquisa marinha" data-h="suporte-a-pesquisa-marinha.html" aria-pressed="false">Suporte à pesquisa marinha</button><button class="cp" data-k="loja" data-g="Estação do Mar" data-n="Loja de equipamentos" data-h="loja-de-equipamentos.html" aria-pressed="false">Loja de equipamentos</button><button class="cp" data-k="galeria" data-g="Estação do Mar" data-n="Galeria de vídeos" data-h="galeria-de-videos.html" aria-pressed="false">Galeria de vídeos</button></div></div>
-      <div class="info" id="info" aria-live="polite"><h4>Toque em um ponto</h4><p>Escolha um ponto no mapa ou na lista.</p></div>
-    </div></div></section>
-<div class="wave" style="--prev:#02131c;--next:#02131c" aria-hidden="true"><div class="wave__t"><svg viewBox="0 0 1200 100" preserveAspectRatio="none"><path d="M0 50C150 0 450 0 600 50C750 100 1050 100 1200 50V100H0Z"/></svg><svg viewBox="0 0 1200 100" preserveAspectRatio="none"><path d="M0 50C150 0 450 0 600 50C750 100 1050 100 1200 50V100H0Z"/></svg></div><div class="wave__t"><svg viewBox="0 0 1200 100" preserveAspectRatio="none"><path d="M0 50C150 0 450 0 600 50C750 100 1050 100 1200 50V100H0Z"/></svg><svg viewBox="0 0 1200 100" preserveAspectRatio="none"><path d="M0 50C150 0 450 0 600 50C750 100 1050 100 1200 50V100H0Z"/></svg></div><div class="wave__topo wave__topo--b"></div></div>
+<!-- PONTOS: MAPA -->
+<section class="crsec crsec--deep2 crfirst" aria-labelledby="h1">
+  <div class="crfirst__bg" aria-hidden="true"><img src="assets/img/bg-cardume-laje.webp" alt="" loading="lazy" decoding="async"></div>
+  <div class="wrap">
+    <div class="crfirst__head"><nav class="crumbs" aria-label="Você está em"><a href="index.html">Início</a><span aria-hidden="true">›</span><span>Pontos de mergulho</span></nav><h1 class="h1 crfirst__h1" id="h1">Pontos de mergulho</h1><p class="crfirst__lead mapx__lead rv">Do nosso centro de mergulho na Praia do Guaiúba saímos para os melhores pontos do Guarujá e para a Laje de Santos. Clique em um ponto no mapa para conhecer cada mergulho.</p></div>
+  </div>
+  <div class="mapx rv">
+    <div class="mapa__wrap mapx__map">
+      <div class="mapa mapa--x" id="mapa" data-modo="todos" role="region" aria-label="Mapa da Enseada do Guaiúba com o centro de mergulho e os pontos de mergulho"></div>
+      <div class="mapa__leg" aria-hidden="true"><span><i class="mapa__leg-base"></i>Centro de mergulho</span><span><i class="mapa__leg-pt"></i>Pontos de mergulho</span></div>
+    </div>
+    <aside class="mapx__p" data-mapa-painel aria-live="polite" aria-label="Informações do ponto de mergulho">
+      <div class="mapx__hint"><span class="mapx__radar" aria-hidden="true"><i></i><img src="assets/img/logo-estacao.webp" alt=""></span><p class="mapx__hk">Radar Estação do Mar</p><p class="mapx__ht">Clique em um ponto do mapa</p><p>Aqui aparece uma foto, uma descrição rápida e o link para conhecer melhor cada mergulho. A seta no tracejado leva você até a Laje de Santos.</p></div>
+      <div class="mapx__card" hidden></div>
+    </aside>
+  </div>
+</section>
+<div class="wave" style="--prev:#04384a;--next:#02131c" aria-hidden="true"><div class="wave__t"><svg viewBox="0 0 1200 100" preserveAspectRatio="none"><path d="M0 50C150 0 450 0 600 50C750 100 1050 100 1200 50V100H0Z"/></svg><svg viewBox="0 0 1200 100" preserveAspectRatio="none"><path d="M0 50C150 0 450 0 600 50C750 100 1050 100 1200 50V100H0Z"/></svg></div><div class="wave__t"><svg viewBox="0 0 1200 100" preserveAspectRatio="none"><path d="M0 50C150 0 450 0 600 50C750 100 1050 100 1200 50V100H0Z"/></svg><svg viewBox="0 0 1200 100" preserveAspectRatio="none"><path d="M0 50C150 0 450 0 600 50C750 100 1050 100 1200 50V100H0Z"/></svg></div><div class="wave__topo wave__topo--b"></div></div>
 <!-- RODAPÉ / CONTATOS -->
 <footer class="ft2" id="contato">
   <div class="ft2__topo" aria-hidden="true"></div>
   <div class="wrap">
     <div class="ft2__cta rv">
       <div class="ft2__cta-txt">
-        <p class="eyebrow ft2__kick">Bora para a água?</p>
-        <h2 class="ft2__title">Sua próxima aventura pode começar agora.</h2>
+        <p class="eyebrow ft2__kick">Escolheu seu ponto?</p>
+        <h2 class="ft2__title">Vamos mergulhar juntos no Guarujá.</h2>
       </div>
       <a class="btn btn--sun ft2__wa" data-wa href="https://wa.me/5513997692440?text=Ola%20Estacao%20do%20Mar,%20quero%20aventura!" target="_blank" rel="noopener"><img src="assets/img/whatsapp-branco.svg" width="22" height="22" alt="">Chamar no WhatsApp</a>
     </div>
@@ -145,6 +137,8 @@
 <script src="assets/js/gsap.min.js" defer></script>
 <script src="assets/js/ScrollTrigger.min.js" defer></script>
 <script src="assets/js/app.js" defer></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+<script src="assets/js/mapa-pontos.js" defer></script>
 <noscript><style>#intro{display:none}.slide:first-child{visibility:visible;opacity:1}html.anim .rv,html.anim .card,html.anim .tile{opacity:1!important;transform:none!important}</style></noscript>
 </body>
 </html>
