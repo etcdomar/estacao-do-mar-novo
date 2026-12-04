@@ -1669,3 +1669,17 @@ main{overflow-x:clip}
 .bnfirst .crfirst__h1{font-size:clamp(1.2rem,5.2vw,3rem);line-height:1.05;white-space:nowrap}
 .bnh__t{font-size:clamp(1.8rem,3.4vw,3rem)}
 @media(max-width:600px){.bnfirst .crfirst__h1{font-size:4.6vw}}
+/* banana v4: topo mais compacto, quadradinhos centralizados, foto mais alta e à direita */
+.nw{white-space:nowrap}
+.bnfirst{padding-bottom:clamp(40px,4vw,64px)}
+.bnfirst .bnh{gap:clamp(24px,4vw,56px)}
+.bnfirst .bnh__txt{gap:14px}
+.bnh__s{max-width:470px;gap:8px}
+.bnh__s li{justify-items:center;align-content:center;text-align:center;padding:10px 8px;gap:4px;border-radius:16px}
+.bnh__s b{font-size:1.15rem}
+.bnh__s svg{width:24px;height:24px}
+.bnh__s span{font-size:.7rem}
+.bnh__pol{padding:12px 12px 34px}
+@media(min-width:900px){
+  .bnfirst .bnh__ph{justify-self:end;width:min(380px,100%);margin-top:-70px;margin-right:-10px}
+}
