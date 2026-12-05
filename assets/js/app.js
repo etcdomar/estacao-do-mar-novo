@@ -265,7 +265,7 @@ window.addEventListener('load',function(){if(anim)ScrollTrigger.refresh()});
 play();
 })();
 
-/* faixas com rolagem horizontal (Nossa equipe): roda do mouse, arrastar e setas */
+/* faixas com rolagem horizontal (Nossa equipe): arrastar e setas */
 (function(){
   document.querySelectorAll('[data-hs]').forEach(function(vp){
     var sec=vp.closest('section'), prev=sec&&sec.querySelector('[data-hs-prev]'), next=sec&&sec.querySelector('[data-hs-next]');
@@ -275,14 +275,7 @@ play();
     if(prev) prev.addEventListener('click',function(){vp.scrollBy({left:-step(),behavior:'smooth'})});
     if(next) next.addEventListener('click',function(){vp.scrollBy({left:step(),behavior:'smooth'})});
     vp.addEventListener('scroll',upd,{passive:true}); addEventListener('resize',upd); upd();
-    /* roda do mouse rola para o lado enquanto o mouse está em cima; nas pontas, a página volta a rolar */
-    vp.addEventListener('wheel',function(e){
-      if(Math.abs(e.deltaX)>Math.abs(e.deltaY)) return;
-      var d=e.deltaY*(e.deltaMode===1?32:1);
-      if((d<0&&vp.scrollLeft<=0)||(d>0&&vp.scrollLeft>=max()-1)) return;
-      e.preventDefault(); vp.style.scrollSnapType='none'; vp.scrollLeft+=d;
-      clearTimeout(vp._t); vp._t=setTimeout(function(){vp.style.scrollSnapType=''},180);
-    },{passive:false});
+    /* a roda do mouse só rola a página na vertical; para o lado é arrastando ou pelas setas */
     /* arrastar com o mouse */
     var down=false,x0=0,s0=0,moved=false;
     vp.addEventListener('pointerdown',function(e){ if(e.pointerType!=='mouse') return; down=true;moved=false;x0=e.clientX;s0=vp.scrollLeft; });
@@ -290,5 +283,14 @@ play();
     addEventListener('pointerup',function(){ if(!down) return; down=false; vp.classList.remove('is-drag'); });
     vp.addEventListener('click',function(e){ if(moved){e.preventDefault();e.stopPropagation();moved=false} },true);
     vp.addEventListener('keydown',function(e){ if(e.key==='ArrowRight'){vp.scrollBy({left:step(),behavior:'smooth'});e.preventDefault()} if(e.key==='ArrowLeft'){vp.scrollBy({left:-step(),behavior:'smooth'});e.preventDefault()} });
+  });
+})();
+
+/* vídeo do batismo: sem tela cheia (duplo clique) e sem menu de "salvar vídeo" */
+(function(){
+  document.querySelectorAll('video[controlslist*="nofullscreen"]').forEach(function(v){
+    v.addEventListener('dblclick',function(e){e.preventDefault()});
+    v.addEventListener('contextmenu',function(e){e.preventDefault()});
+    v.addEventListener('fullscreenchange',function(){ if(document.fullscreenElement===v&&document.exitFullscreen) document.exitFullscreen(); });
   });
 })();
