@@ -145,9 +145,9 @@
     painel.classList.add('is-open');
     var c = painel.querySelector('.mapx__card');
     c.innerHTML = '<button class="mapx__x" type="button" aria-label="Fechar">&times;</button>' +
-      '<div class="mapx__ph"><img src="' + p.img + '" alt="' + p.n + '" style="object-position:' + (p.pos || '50% 50%') + '"></div>' +
+      '<div class="mapx__ph" style="--ph:url(' + new URL(p.img, location.href).href + ')"><img src="' + p.img + '" alt="' + p.n + '"></div>' +
       '<div class="mapx__cb"><p class="mapx__tag">' + p.t + '</p><h2 class="mapx__h">' + p.n + '</h2><p>' + p.d + '</p>' +
-      '<a class="btn btn--sun mapx__btn" href="' + p.h + '">Conheça mais sobre esse ponto de mergulho</a></div>';
+      '<a class="btn btn--sun mapx__btn" href="' + p.h + '"><span>Conheça mais sobre</span><span>esse ponto de mergulho</span></a></div>';
     c.hidden = false;
     c.classList.remove('is-in'); void c.offsetWidth; c.classList.add('is-in');
     c.querySelector('.mapx__x').addEventListener('click', function () { atLaje ? goHome() : hide(); });

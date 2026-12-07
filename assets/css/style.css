@@ -1711,9 +1711,10 @@ main{overflow-x:clip}
 /* laje de santos */
 .ljs{list-style:none;margin:6px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;width:100%}
 @media(max-width:560px){.ljs{grid-template-columns:1fr 1fr}}
-.ljs li{display:grid;gap:4px;justify-items:center;text-align:center;padding:12px 6px;border-radius:16px;background:rgba(2,19,28,.5);border:1px solid rgba(39,228,238,.28)}
+.ljs li{display:grid;gap:3px;justify-items:center;align-content:center;text-align:center;padding:9px 6px;border-radius:16px;background:rgba(2,19,28,.5);border:1px solid rgba(39,228,238,.28)}
 .ljs b{font:800 1.3rem/1 var(--f-d);color:var(--sun)}
 .ljs span{font:800 .58rem/1.3 var(--f-d);letter-spacing:.04em;text-transform:uppercase;color:#cfeeee}
+.ljs span em{display:block;font-style:normal;font-size:1.45em;color:#fff;margin-top:2px}
 .ljh__b{justify-content:flex-start}
 .ljh__go{gap:10px;text-align:center;justify-content:center;max-width:100%;white-space:normal;line-height:1.25}
 .ljm{position:relative;margin-top:clamp(24px,3vw,40px);aspect-ratio:960/740;border-radius:28px;overflow:hidden;border:1px solid rgba(39,228,238,.25);box-shadow:0 50px 90px -50px rgba(0,0,0,.95)}
@@ -1754,44 +1755,6 @@ main{overflow-x:clip}
 
 /* ===== Museu Subaquático ===== */
 .msh__m img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;max-height:620px}
-.mvx{position:relative;height:560vh;background:var(--abyss)}
-.mvx__stick{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
-.mvx__svg{position:absolute;inset:0;width:100%;height:100%;display:block}
-.mvx__top{position:absolute;left:0;right:0;top:0;padding-top:clamp(84px,11vh,120px);padding-bottom:40px;text-align:center;pointer-events:none;background:linear-gradient(180deg,rgba(2,19,28,.85),rgba(2,19,28,.4) 65%,transparent);transition:opacity .5s}
-.mvx__top .h2{margin:0;font-size:clamp(1.3rem,3.2vw,2.4rem)}
-.mvx__top .eyebrow{margin-bottom:6px}
-.mvx__cap{position:absolute;left:50%;bottom:clamp(18px,4vh,40px);transform:translateX(-50%);margin:0;width:max-content;max-width:calc(100% - 40px);padding:10px 20px;border-radius:999px;background:rgba(2,19,28,.78);border:1px solid rgba(255,210,63,.45);color:#fff;font-size:clamp(.8rem,1.1vw,.98rem);text-align:center;backdrop-filter:blur(6px)}
-.mvx__depth{position:absolute;right:clamp(14px,3vw,40px);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;padding:12px 14px;border-radius:14px;background:rgba(2,19,28,.7);border:1px solid rgba(39,228,238,.35);color:#27e4ee;font-family:var(--display,inherit);line-height:1}
-.mvx__depth b{font-size:clamp(1.3rem,2.4vw,2rem)}
-.mvx__depth small{margin-top:4px;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:#cdeff3}
-.mvx__bar{position:absolute;left:clamp(12px,2.4vw,32px);top:22%;bottom:22%;width:4px;border-radius:4px;background:rgba(255,255,255,.15)}
-.mvx__bar i{display:block;width:100%;height:0;border-radius:4px;background:var(--sun,#ffd23f)}
-.mvx.is-over .mvx__top{opacity:0}
-.mvx__ilha{font:700 34px/1 var(--display,sans-serif);fill:#e9fbff;letter-spacing:.06em;text-transform:uppercase;opacity:.9}
-.mvx__lb{opacity:0;transition:opacity .45s}
-.mvx__lb.on{opacity:1}
-.mvx__lb text{font:700 18px/1 var(--display,sans-serif);fill:#fff;letter-spacing:.04em;text-transform:uppercase}
-.mvx__school{animation:mvSwim 16s ease-in-out infinite alternate}
-@keyframes mvSwim{from{translate:-60px 0}to{translate:80px -24px}}
-.mvx__bub circle{animation:mvBub 1.8s ease-out infinite;opacity:0}
-@keyframes mvBub{0%{translate:0 0;opacity:.9}100%{translate:6px -70px;opacity:0}}
-.mvx__ray{animation:mvRay 7s ease-in-out infinite alternate}
-@keyframes mvRay{from{opacity:.55}to{opacity:1}}
-.mvx__list{position:relative;padding:clamp(40px,6vw,70px) 0 clamp(20px,3vw,40px);text-align:center}
-.mvx__lt{margin:0 0 14px;font-family:var(--display,inherit);text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;color:var(--sun,#ffd23f)}
-.mvx__list ul{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0;padding:0;list-style:none}
-.mvx__list li{padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.05);font-size:.88rem;color:#e9fbff}
-.mvx__nt{margin:16px 0 0;font-size:.78rem;opacity:.65}
-.mpr__g{display:grid;gap:clamp(16px,2vw,24px);grid-template-columns:repeat(auto-fit,minmax(260px,1fr));max-width:900px;margin:0 auto;padding:0;list-style:none}
-.mpr__c{position:relative;padding:26px 24px 24px;border-radius:20px;background:rgba(2,19,28,.55);border:1px solid rgba(255,255,255,.1)}
-.mpr__tv{display:block;width:58px;height:40px;margin-bottom:16px;border:3px solid var(--sun,#ffd23f);border-radius:8px;position:relative}
-.mpr__tv::after{content:"";position:absolute;left:50%;bottom:-11px;width:22px;height:3px;margin-left:-11px;background:var(--sun,#ffd23f);border-radius:2px}
-.mpr__tv i{position:absolute;left:50%;top:50%;width:0;height:0;margin:-7px 0 0 -4px;border-left:12px solid #fff;border-top:7px solid transparent;border-bottom:7px solid transparent}
-.mpr__c small{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:#27e4ee}
-.mpr__c b{display:block;margin:4px 0 10px;font-family:var(--display,inherit);font-size:1.25rem;text-transform:uppercase}
-.mpr__c p{margin:0;opacity:.85}
-@media(max-width:700px){.mvx{height:460vh}.mvx__cap{bottom:84px;max-width:calc(100% - 32px)}.mvx__depth{top:auto;bottom:150px;right:12px;transform:none;padding:8px 10px}.mvx__bar{top:30%;bottom:30%}.mvx__cap{border-radius:16px}}
-@media(prefers-reduced-motion:reduce){.mvx{height:auto}.mvx__stick{position:relative;height:80vh}.mvx__school,.mvx__bub circle,.mvx__ray{animation:none}}
 .msh .crin__m--solo .crin__a{aspect-ratio:4/5;max-height:620px}
 @media(min-width:900px){.crin__g.msh{grid-template-columns:.8fr 1.2fr}}
 @media(max-width:599px){.ljm{overflow:visible}.ljm .ljm__tip{width:100%;max-width:none;box-sizing:border-box}.ljm{transition:margin-bottom .25s}}
@@ -1805,3 +1768,272 @@ main{overflow-x:clip}
 /* OWD bônus: foto do naufrágio espelhada (mergulhador e naufrágio do lado direito, livre do texto) */
 .crbonus>img[src*="owd-naufragio"]{transform:scaleX(-1);object-position:50% 45%}
 .crbonus:has(img[src*="owd-naufragio"])::after{background:linear-gradient(90deg,rgba(2,19,28,.92) 0,rgba(2,19,28,.7) 42%,rgba(2,19,28,.15) 75%,rgba(2,19,28,0))}
+/* pontos de mergulho: a foto do ponto aparece sempre inteira (sem corte), com o fundo preenchido pela mesma foto desfocada */
+.mapx__ph{position:relative;isolation:isolate}
+.mapx__ph::before{content:"";position:absolute;inset:-20px;z-index:-1;background:var(--ph) center/cover no-repeat;filter:blur(18px) brightness(.55) saturate(1.2)}
+.mapx__ph img{object-fit:contain!important;object-position:50% 50%!important}
+/* botão do ponto sempre em 2 linhas */
+.mapx__btn{flex-direction:column;gap:2px;line-height:1.15;padding-left:14px;padding-right:14px;font-size:clamp(.66rem,.78vw,.82rem)}
+.mapx__btn span{display:block;white-space:nowrap}
+.mpop img{height:170px;object-fit:contain;background:#02131c}
+
+/* ===== Laje v2: carrossel, mapa 3D, cores dos níveis ===== */
+.ljc{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:28px;background:#04384a}
+.ljc .ljc__s{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .9s ease,transform 5.5s ease}
+.ljc .ljc__s.is-on{opacity:1;transform:scale(1)}
+.ljc__a{position:absolute;top:50%;z-index:2;width:42px;height:42px;margin-top:-21px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(2,19,28,.6);color:#fff;font-size:26px;line-height:1;cursor:pointer;display:grid;place-items:center;padding:0 0 3px;opacity:0;transition:opacity .25s,background .2s}
+.ljc__a--p{left:12px}.ljc__a--n{right:12px}
+.ljc:hover .ljc__a,.ljc__a:focus-visible{opacity:1}
+.ljc__a:hover{background:var(--sun);color:#02131c}
+.ljc__dots{position:absolute;left:0;right:0;bottom:14px;z-index:2;display:flex;justify-content:center;gap:7px}
+.ljc__d{width:8px;height:8px;padding:0;border:0;border-radius:99px;background:rgba(255,255,255,.5);cursor:pointer;transition:width .3s,background .3s}
+.ljc__d.is-on{width:24px;background:var(--sun)}
+.ljc__cr{position:absolute;right:14px;top:12px;z-index:2;margin:0;padding:4px 10px;border-radius:99px;background:rgba(2,19,28,.55);font-size:.68rem;color:#dff5f5;letter-spacing:.02em}
+@media(hover:none){.ljc__a{opacity:1;width:36px;height:36px;margin-top:-18px}}
+.ljm .ljm__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.ljm .ljm__arrow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.ljm{aspect-ratio:1200/925;background:#082c42}
+@media(max-width:599px){.ljm .ljm__img{border-radius:18px}}
+/* níveis: 1 turquesa, 2 verde, 3 roxo */
+.ljm__pt--l2{--ring:#3ddc84}
+.ljm__pt--l3{--ring:#a970ff}
+.ljm__lv--2{background:#3ddc84}
+.ljm__lv--3{background:#a970ff;color:#fff}
+.ljm .ljm__name{left:58%;top:55.5%;transform:translate(-50%,-50%) rotate(33deg);color:rgba(2,19,28,.55);text-shadow:0 1px 0 rgba(255,255,255,.35)}
+
+/* ===== Museu v2: animação 3D integrada ao fundo de linhas, lista das esculturas e imprensa ===== */
+.mvx{position:relative;padding:clamp(70px,9vw,110px) 0 clamp(40px,5vw,70px);background:var(--abyss) url(../img/contornos.svg) center/cover no-repeat fixed}
+.mvx__stick{position:relative;outline:none}
+.mvx__top{position:relative;text-align:center;margin-bottom:clamp(8px,1.5vw,18px)}
+.mvx__top .h2{margin:0;font-size:clamp(1.35rem,2.8vw,2.3rem)}
+.mvx__top .eyebrow{margin-bottom:6px}
+/* a cena fica numa "janela" escura que esconde as linhas de fundo e se mistura com elas nas bordas */
+.mvx__scene{position:relative;width:min(100% - 24px,1440px);height:min(calc((100vw - 24px)*.4375),630px,62vh);min-height:300px;margin:0 auto;overflow:hidden;
+  background:radial-gradient(62% 70% at 50% 52%,#03222e 40%,rgba(3,34,46,.75) 70%,rgba(3,34,46,0) 100%);
+  -webkit-mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(180deg,transparent,#000 8%,#000 84%,transparent);-webkit-mask-composite:source-in;
+  mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(180deg,transparent,#000 8%,#000 84%,transparent);mask-composite:intersect}
+.mvx__world{position:absolute;left:0;top:0;width:1600px;height:660px;transform-origin:0 0;will-change:transform}
+.mvx__world::before{content:"";position:absolute;left:0;right:0;top:0;height:72px;background:linear-gradient(180deg,rgba(150,215,230,.10),rgba(150,215,230,0))}
+.mvx__surf{position:absolute;left:0;top:50px;width:1600px;height:40px;fill:none;stroke:rgba(205,239,243,.6);stroke-width:2.2;stroke-linecap:round}
+.mvx__boat{position:absolute;left:60px;top:2px;width:200px;height:auto;z-index:80;animation:mvBob 4s ease-in-out infinite;transform-origin:50% 75%}
+@keyframes mvBob{0%,100%{transform:translateY(0) rotate(-.6deg)}50%{transform:translateY(3px) rotate(.6deg)}}
+.mvx__boia{position:absolute;left:303px;top:63px;width:18px;height:18px;border-radius:50%;z-index:79;background:radial-gradient(circle at 35% 35%,#ffb066,#ff7a1a 55%,#b8470a);box-shadow:0 0 0 3px rgba(255,122,26,.18);animation:mvBob 3.2s ease-in-out infinite}
+.mvx__floor{position:absolute;left:-80px;right:-80px;top:250px;bottom:-30px;
+  background:repeating-linear-gradient(177deg,transparent 0 24px,rgba(255,236,190,.045) 24px 26px),radial-gradient(75% 90% at 50% 100%,rgba(196,170,118,.40),rgba(120,120,90,.16) 55%,transparent 80%);
+  -webkit-mask:linear-gradient(180deg,transparent,#000 35%,#000 85%,transparent);mask:linear-gradient(180deg,transparent,#000 35%,#000 85%,transparent)}
+.mvx__ropes{position:absolute;left:0;top:0;width:1600px;height:660px;z-index:1;overflow:visible;pointer-events:none}
+.mvx__ropes path{fill:none;stroke-linecap:round}
+.mvx__ropes path{fill:none;stroke-linecap:round}
+.mvx__rl{stroke:rgba(86,68,42,.9)}
+.mvx__rhl{stroke:rgba(236,222,186,.55)}
+.mvx__rsh{stroke:rgba(30,22,10,.14)}
+.mvx__desc{stroke:rgba(255,226,150,.6);stroke-width:1.4}
+.mvx__st{position:absolute;margin:0;transition:filter .5s;cursor:pointer}
+.mvx__st::before{content:"";position:absolute;left:8%;right:2%;bottom:3%;height:12%;border-radius:50%;background:radial-gradient(closest-side,rgba(2,19,28,.55),transparent)}
+.mvx__st img{position:relative;display:block;width:100%;height:auto;transition:filter .5s;filter:brightness(calc(1 - var(--fog,0)*.2)) saturate(calc(1 - var(--fog,0)*.35)) hue-rotate(calc(var(--fog,0)*-14deg)) contrast(calc(1 - var(--fog,0)*.12))}
+.mvx__st figcaption{position:absolute;left:50%;bottom:100%;transform:translate(-50%,8px);padding:6px 14px;border-radius:999px;background:rgba(2,19,28,.88);border:1.5px solid var(--sun,#ffd23f);color:#fff;
+  font:700 15px/1 var(--display,sans-serif);letter-spacing:.03em;text-transform:uppercase;white-space:nowrap;opacity:0;transition:opacity .4s,transform .4s;pointer-events:none}
+.mvx__st.on{z-index:90!important}
+.mvx__st.on figcaption{opacity:1;transform:translate(-20%,-30px)}
+.mvx__st.on img{filter:brightness(1.12) drop-shadow(0 0 14px rgba(255,210,63,.45))}
+.mvx__st:hover img{filter:brightness(1.08)}
+.mvx__diver{position:absolute;left:0;top:0;transform-origin:50% 40%;will-change:transform;pointer-events:none}
+.mvx__diver img{display:block;width:100%;height:auto;filter:drop-shadow(0 10px 8px rgba(2,19,28,.35));animation:mvSwim 3s ease-in-out infinite}
+@keyframes mvSwim{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.mvx__bub{position:absolute;right:4%;top:-10%;width:20px;height:20px}
+.mvx__bub i{position:absolute;left:0;bottom:0;width:7px;height:7px;border:1.5px solid rgba(233,251,255,.8);border-radius:50%;opacity:0;animation:mvBub 2s ease-out infinite}
+.mvx__bub i:nth-child(2){animation-delay:.5s;width:5px;height:5px}.mvx__bub i:nth-child(3){animation-delay:1s;width:9px;height:9px}.mvx__bub i:nth-child(4){animation-delay:1.5s}
+@keyframes mvBub{0%{transform:translate(0,0);opacity:.9}100%{transform:translate(8px,-80px);opacity:0}}
+.mvx__depth{position:absolute;right:10%;top:10%;display:flex;flex-direction:column;align-items:center;padding:10px 14px;border-radius:14px;background:rgba(2,19,28,.7);border:1px solid rgba(39,228,238,.35);color:#27e4ee;font-family:var(--display,inherit);line-height:1;z-index:2}
+.mvx__depth b{font-size:clamp(1.1rem,2vw,1.6rem)}
+.mvx__depth small{margin-top:4px;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:#cdeff3}
+.mvx__ui{display:flex;justify-content:center;width:min(100% - 32px,900px);margin:clamp(12px,1.6vw,20px) auto 0}
+.mvx__sand{position:absolute;left:0;top:220px;width:1600px;height:440px;pointer-events:none}
+.mvx__snow{position:absolute;inset:80px 0 0;pointer-events:none;z-index:95;opacity:.55;
+  background-image:radial-gradient(1.6px 1.6px at 12% 30%,#e9fbff,transparent),radial-gradient(1.2px 1.2px at 38% 62%,#e9fbff,transparent),radial-gradient(2px 2px at 61% 18%,#e9fbff,transparent),radial-gradient(1.3px 1.3px at 82% 48%,#e9fbff,transparent),radial-gradient(1.5px 1.5px at 24% 82%,#e9fbff,transparent),radial-gradient(1.1px 1.1px at 71% 76%,#e9fbff,transparent),radial-gradient(1.4px 1.4px at 92% 12%,#e9fbff,transparent),radial-gradient(1.2px 1.2px at 5% 58%,#e9fbff,transparent);
+  background-size:420px 300px;animation:mvSnow 26s linear infinite}
+@keyframes mvSnow{from{background-position:0 0}to{background-position:-420px 300px}}
+.mvx__splash{position:absolute;left:292px;top:70px;width:0;height:0;z-index:86;pointer-events:none}
+.mvx__splash i{position:absolute;left:-30px;top:-8px;width:60px;height:16px;border:2px solid rgba(233,251,255,.85);border-radius:50%;opacity:0}
+.mvx__splash.go i{animation:mvSplash 1s ease-out forwards}.mvx__splash.go i:nth-child(2){animation-delay:.15s}.mvx__splash.go i:nth-child(3){animation-delay:.3s}
+@keyframes mvSplash{0%{transform:scale(.3);opacity:1}100%{transform:scale(2.2);opacity:0}}
+.mvx__cap{flex:1 1 380px;margin:0;min-height:3.2em;padding:12px 20px;border-radius:18px;background:rgba(2,19,28,.75);border:1px solid rgba(255,210,63,.4);color:#fff;font-size:clamp(.86rem,1.05vw,.98rem);line-height:1.45}
+.mvx__cap b{display:block;color:var(--sun,#ffd23f);margin-bottom:2px;font-family:var(--display,inherit);text-transform:uppercase;font-size:.92em;letter-spacing:.03em}
+.mvx__nav{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 auto clamp(12px,1.6vw,20px)}
+.mvx__count{min-width:4.2em;text-align:center;font:700 .95rem/1 var(--display,inherit);color:#cdeff3}
+.mvx__btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;min-width:52px;padding:0 14px;border-radius:999px;border:1.5px solid #5cc8ff;background:rgba(2,19,28,.6);color:#fff;font:700 .95rem/1 var(--display,inherit);text-transform:uppercase;letter-spacing:.03em;cursor:pointer;transition:background .25s,color .25s,transform .25s,opacity .25s}
+.mvx__btn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.mvx__next{height:58px;padding:0 22px 0 30px;font-size:1.05rem;border-color:#5cc8ff;background:linear-gradient(180deg,#2ea8f0,#1673c9);color:#fff;box-shadow:0 8px 24px rgba(22,115,201,.35)}
+.mvx__next svg{width:24px;height:24px}
+.mvx__btn:hover:not(:disabled),.mvx__btn:focus-visible{transform:translateY(-2px)}
+.mvx__btn:disabled{opacity:.3;cursor:default}
+.mvx:not(.is-used) .mvx__next{animation:mvPulse 1.8s ease-out infinite}
+@keyframes mvPulse{0%{box-shadow:0 0 0 0 rgba(46,168,240,.6)}100%{box-shadow:0 0 0 20px rgba(46,168,240,0)}}
+.mvx:not(.is-used) .mvx__next svg{animation:mvNudge 1.2s ease-in-out infinite}
+@keyframes mvNudge{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}
+@media(max-width:899px){.mvx{background-image:none}}
+@media(max-width:719px){.mvx__scene{height:420px;min-height:0;width:100%;border-radius:0;
+  -webkit-mask:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);background:#03222e}
+  .mvx__depth{top:14px;right:8%;padding:7px 10px}.mvx__ui{width:calc(100% - 28px)}.mvx__cap{flex-basis:100%}.mvx__nav{width:calc(100% - 28px)}.mvx__next{flex:1;white-space:nowrap;font-size:.9rem;padding:0 14px 0 18px}}
+@media(prefers-reduced-motion:reduce){.mvx__snow,.mvx__bub i,.mvx__boat,.mvx__boia,.mvx__diver img,.mvx__next,.mvx__next svg{animation:none!important}}
+
+/* lista das esculturas (checklist) + o artista */
+.mvl__g{display:grid;gap:clamp(36px,5vw,64px);align-items:start}
+.mvl__lst ol{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:0 40px;counter-reset:mv}
+@media(min-width:860px){.mvl__lst ol{grid-template-columns:1fr 1fr;grid-template-rows:repeat(8,auto);grid-auto-flow:column}}
+.mvl__lst li{display:grid;grid-template-columns:30px 1fr;column-gap:14px;align-items:start;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.mvl__ck{grid-row:span 2;width:26px;height:26px;border-radius:8px;background:rgba(255,210,63,.14);border:1.5px solid var(--sun,#ffd23f);display:grid;place-items:center}
+.mvl__ck svg{width:16px;height:16px;fill:none;stroke:var(--sun,#ffd23f);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.mvl__lst li{counter-increment:mv}.mvl__lst li b::before{content:counter(mv) ". ";color:var(--sun,#ffd23f)}
+.mvl__lst li b{font-family:var(--display,inherit);text-transform:uppercase;font-size:.92rem;letter-spacing:.02em;line-height:1.2}
+.mvl__lst li small{font-size:.9rem;opacity:.8;line-height:1.45;margin-top:4px}
+.mvl__nt{margin:18px 0 0;font-size:.78rem;opacity:.6}
+.mvl__art{padding:clamp(18px,2.4vw,28px);border-radius:24px;background:rgba(4,56,74,.45);border:1px solid rgba(39,228,238,.18)}
+@media(min-width:900px){.mvl__art{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(24px,3vw,44px);align-items:center}}
+.mvl__art figure{margin:0 0 18px}
+.mvl__ph{display:grid;grid-template-columns:.62fr 1fr;gap:12px;align-items:stretch}
+.mvl__ph figure{margin:0;display:flex;flex-direction:column}
+.mvl__ph img{flex:1;min-height:0;object-fit:cover;height:100%}
+@media(max-width:899px){.mvl__ph{margin-bottom:18px}}
+@media(min-width:900px){.mvl__art figure{margin:0}}
+.mvl__art img{display:block;width:100%;height:auto;border-radius:16px}
+.mvl__art figcaption{margin-top:8px;font-size:.76rem;opacity:.65}
+.mvl__art h3{margin:0 0 10px;font-family:var(--display,inherit);text-transform:uppercase;font-size:1.15rem;color:var(--sun,#ffd23f)}
+.mvl__art p{margin:0 0 12px;font-size:.95rem;line-height:1.55;opacity:.9}
+
+/* imprensa */
+.mpr__tv{list-style:none;margin:0;padding:0;display:grid;gap:clamp(16px,2vw,26px);grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.mpr__tvc figure{position:relative;margin:0 0 14px;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.12);aspect-ratio:16/9}
+.mpr__tvc img{display:block;width:100%;height:100%;object-fit:cover}
+.mpr__play{position:absolute;left:14px;top:14px;padding:5px 10px 5px 26px;border-radius:999px;background:rgba(2,19,28,.8);font-size:0}
+.mpr__play::before{content:"";position:absolute;left:11px;top:50%;margin-top:-6px;border-left:10px solid var(--sun,#ffd23f);border-top:6px solid transparent;border-bottom:6px solid transparent}
+.mpr__play::after{content:"NA TV";font:700 11px/1 var(--display,sans-serif);letter-spacing:.1em;color:#fff}
+.mpr__tvc small{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:#27e4ee}
+.mpr__tvc b{display:block;margin:4px 0 8px;font-family:var(--display,inherit);font-size:1.15rem;text-transform:uppercase}
+.mpr__tvc p{margin:0;opacity:.85;font-size:.95rem}
+.mpr__h{margin:clamp(40px,5vw,60px) 0 16px;font-family:var(--display,inherit);text-transform:uppercase;font-size:clamp(1rem,1.6vw,1.25rem)}
+.mpr__arts{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.mpr__a{display:flex;flex-direction:column;gap:6px;height:100%;box-sizing:border-box;padding:18px 20px;border-radius:16px;background:rgba(2,19,28,.5);border:1px solid rgba(255,255,255,.1);color:inherit;text-decoration:none;transition:border-color .25s,transform .25s}
+.mpr__a:hover,.mpr__a:focus-visible{border-color:var(--sun,#ffd23f);transform:translateY(-2px)}
+.mpr__a small{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#27e4ee}
+.mpr__a b{font-size:1rem;line-height:1.35}
+.mpr__a span{margin-top:auto;padding-top:6px;font-size:.82rem;color:var(--sun,#ffd23f);font-weight:600}
+
+.mvl{padding-bottom:clamp(28px,3.5vw,48px)}
+.mvl+.clb{padding-top:clamp(28px,3.5vw,48px)}
+.mvx__diver.is-sit img{clip-path:inset(0 0 0 46%);animation:none}
+.mvx__diver.is-sit .mvx__bub{display:none}
+.mvx__btn svg{flex-shrink:0}
+/* menu flutuante "fantasma" quando a pessoa para de rolar */
+.nav{transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .5s ease}
+@media(min-width:900px) and (hover:hover){.nav.is-ghost{opacity:.16}.nav.is-ghost:hover{opacity:1}}
+/* ===== Telas de notebook pequenas (pouca altura): seções mais compactas para caber título + conteúdo ===== */
+@media(min-width:900px) and (max-height:820px){
+  .s70,.cur,.pt,.sim,.pg,.exp,.eqcta,.pqdna,.pqa,.pqp,.pqc,.clc,.clb,.clg,.clx,.eqf,.crsec{padding-top:clamp(36px,7vh,62px);padding-bottom:clamp(36px,7vh,62px)}
+  .crsec--compact{padding-top:clamp(28px,5vh,48px);padding-bottom:clamp(28px,5vh,48px)}
+  .mvx{padding-top:clamp(40px,7vh,64px)}
+  .h2{font-size:clamp(1.5rem,4.8vh,2.3rem)}
+  .sechead{gap:8px;margin-bottom:clamp(16px,3vh,28px)}
+  .lead{font-size:1rem}
+}
+@media(min-width:900px) and (max-height:820px){
+  .clb__g{margin-top:clamp(14px,2.4vh,26px);gap:14px}
+  .clb__c{display:grid;grid-template-columns:44px 1fr;column-gap:14px;align-items:start;padding:16px 18px}
+  .clb__c .clb__i{grid-row:span 2;width:44px;height:44px;margin:0;border-radius:13px}
+  .clb__c h3{margin-top:0}
+  .clx__b{margin-top:clamp(16px,2.6vh,28px)}
+}
+.mpr__eye{font-size:.9rem;font-weight:800;letter-spacing:.2em}
+.mpr__head .lead{max-width:min(100%,1040px)}
+.mpr__h{text-align:center}
+@media(min-width:900px) and (max-height:820px){
+  .mvx{padding-bottom:clamp(24px,4vh,40px)}
+  .mvx__top{margin-bottom:6px}.mvx__top .eyebrow{margin-bottom:2px}
+  .mvx__nav{margin-bottom:10px}
+  .mvx__next{height:50px}.mvx__btn{height:46px;min-width:46px}
+  .mvx__scene{height:min(calc((100vw - 24px)*.4375),56vh)}
+  .mvx__ui{margin-top:10px}
+  .mvx__cap{min-height:0;padding:9px 18px}
+}
+
+/* museu: lista das esculturas à esquerda, artista à direita (seção mais enxuta) */
+.mvl__lst li{padding:9px 0;column-gap:12px;grid-template-columns:24px 1fr}
+.mvl__ck{width:22px;height:22px;border-radius:7px}.mvl__ck svg{width:13px;height:13px}
+.mvl__lst li b{font-size:.84rem}
+.mvl__lst li small{font-size:.8rem;line-height:1.4;margin-top:2px}
+.mvl__lst ol{margin-top:14px;gap:0 28px}
+@media(min-width:1000px){
+  .mvl__g{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,3vw,48px)}
+  .mvl__art{display:block;position:sticky;top:90px;margin-top:8px}
+  .mvl__ph{grid-template-columns:.62fr 1fr;height:clamp(150px,13vw,200px);margin-bottom:14px}
+  .mvl__ph figure{min-height:0}.mvl__ph figcaption{display:none}
+  .mvl__art p{font-size:.87rem;line-height:1.5;margin-bottom:10px}
+  .mvl__art p:last-child{margin-bottom:0}
+}
+@media(min-width:860px) and (max-width:999px){.mvl__art{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}}
+/* bordas da cena: areia, superfície e luz se estendem além do desenho e somem em degradê (sem "caixa") */
+.mvx__sand{left:-260px;width:2120px;
+  -webkit-mask:linear-gradient(90deg,transparent,#000 11%,#000 89%,transparent),linear-gradient(180deg,transparent,#000 18%,#000 78%,transparent);-webkit-mask-composite:source-in;
+  mask:linear-gradient(90deg,transparent,#000 11%,#000 89%,transparent),linear-gradient(180deg,transparent,#000 18%,#000 78%,transparent);mask-composite:intersect}
+.mvx__surf{left:-260px;width:2120px;-webkit-mask:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
+.mvx__world::before{left:-260px;right:-260px;-webkit-mask:linear-gradient(90deg,transparent,#000 20%,#000 80%,transparent);mask:linear-gradient(90deg,transparent,#000 20%,#000 80%,transparent)}
+.mvl__lst li{padding:7px 0}.mvl__lst li small{font-size:.78rem;line-height:1.38}
+@media(min-width:1000px){.mvl__g{grid-template-columns:minmax(0,1.75fr) minmax(0,1fr)}.mvl__lst .h2{margin-bottom:0}}
+.mvl__lst li{align-content:start}
+@media(max-width:719px){.mvx__scene{background:linear-gradient(180deg,rgba(3,34,46,0),#03222e 12%,#03222e 85%,rgba(3,34,46,0));
+  -webkit-mask:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(180deg,transparent,#000 6%,#000 90%,transparent);-webkit-mask-composite:source-in;
+  mask:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(180deg,transparent,#000 6%,#000 90%,transparent);mask-composite:intersect}}
+/* rodada 6: cena com moldura definida, arredondada e em relevo, como os cards do site; as linhas de profundidade passam por baixo */
+.mvx__scene,.mvx__scene{-webkit-mask:none;mask:none;border-radius:28px;
+  background:linear-gradient(180deg,#0a4556 0%,#063443 16%,#04293a 45%,#031f2c 100%);
+  border:1px solid rgba(39,228,238,.22);
+  box-shadow:0 22px 50px rgba(1,10,16,.55),0 2px 0 rgba(255,255,255,.04),inset 0 1px 0 rgba(255,255,255,.10),inset 0 -14px 30px rgba(1,10,16,.35),inset 0 0 0 1px rgba(255,255,255,.03)}
+.mvx__sand{left:-400px;width:2400px;-webkit-mask:none;mask:none}
+.mvx__surf{left:-400px;width:2400px;-webkit-mask:none;mask:none}
+.mvx__world::before{left:-400px;right:-400px;-webkit-mask:none;mask:none}
+.mvx__depth{right:clamp(14px,2.4vw,30px);top:clamp(14px,2vw,24px)}
+@media(max-width:719px){.mvx__scene{width:calc(100% - 20px);border-radius:20px;-webkit-mask:none;mask:none;background:linear-gradient(180deg,#0a4556 0%,#063443 16%,#04293a 45%,#031f2c 100%)}
+  .mvx__depth{top:12px;right:12px}}
+/* nome da escultura aparece na base dela */
+.mvx__st figcaption{bottom:1%;transform:translate(-50%,8px)}
+.mvx__st.on figcaption{transform:translate(-50%,0)}
+/* tartaruga e peixes */
+.mvx__turtle,.mvx__fish{position:absolute;left:0;top:0;height:auto;pointer-events:none;will-change:transform;transform-origin:50% 50%}
+.mvx__turtle{z-index:5;filter:drop-shadow(0 8px 10px rgba(1,10,16,.25)) saturate(.9);animation:mvTurt 3.2s ease-in-out infinite}
+.mvx__fish{animation:mvFish .55s ease-in-out infinite alternate;filter:saturate(.9) brightness(.95)}
+.mvx__fish:nth-of-type(2n){animation-duration:.7s}
+@keyframes mvFish{from{scale:1 1}to{scale:.95 1.02}}
+@keyframes mvTurt{0%,100%{scale:1 1}50%{scale:.97 1.03}}
+@media(prefers-reduced-motion:reduce){.mvx__fish,.mvx__turtle{animation:none}}
+/* artista: texto justificado */
+.mvl__art p{text-align:justify;-webkit-hyphens:auto;hyphens:auto}
+/* como funciona (museu): ícone e texto centralizados, botão centralizado */
+.clb--mid .clb__c{text-align:center}
+.clb--mid .clb__c .clb__i{margin-left:auto;margin-right:auto}
+.clb__cta{justify-content:center}
+@media(min-width:900px) and (max-height:820px){.clb--mid .clb__c{display:block;padding:18px 18px}.clb--mid .clb__c .clb__i{width:44px;height:44px;margin:0 auto 8px}}
+.mvx__sand,.mvx__surf,.mvx__turtle,.mvx__fish{max-width:none}
+/* botão "Próxima escultura" um pouco menor */
+.mvx__next{height:48px;padding:0 16px 0 22px;font-size:.92rem}.mvx__next svg{width:20px;height:20px}.mvx__btn{height:46px;min-width:46px}
+/* peixes e tartaruga: sem "vaivém", só deslizam devagar */
+.mvx__fish,.mvx__turtle{animation:none}
+/* mergulhador sentado no tubo do bote (de costas para nós), balança junto com o bote */
+.mvx__sitter{position:absolute;left:121px;top:8px;width:32px;z-index:82;pointer-events:none;animation:mvBob 4s ease-in-out infinite;transform-origin:50% 100%}
+.mvx__sitter img{display:block;width:100%;height:auto;max-width:none;transform-origin:50% 100%}
+.mvx__splash{left:138px;top:72px}
+@media(prefers-reduced-motion:reduce){.mvx__sitter{animation:none}}
+/* bote clicável: volta o mergulhador para o bote */
+.mvx__boat,.mvx__sitter{pointer-events:auto;cursor:pointer}
+/* marinheiro da equipe de superfície, parado no bote */
+.mvx__crew{position:absolute;left:168px;top:-8px;width:35px;height:auto;max-width:none;z-index:81;pointer-events:auto;cursor:pointer;animation:mvBob 4s ease-in-out infinite;transform-origin:50% 100%}
+@media(prefers-reduced-motion:reduce){.mvx__crew{animation:none}}
+/* orientação de como usar a animação (texto branco, menor, embaixo do título) */
+.mvx__how{margin:8px auto 0;max-width:min(100%,920px);color:#e3f4f4;font-size:clamp(.88rem,1.05vw,1rem);line-height:1.5;text-wrap:balance}
+.mvx__how b{color:#fff}
+@media(min-width:900px) and (max-height:820px){.mvx__how{margin-top:4px;font-size:.86rem;line-height:1.4}}
+@media(min-width:900px) and (max-height:820px){.mvx__scene{height:min(calc((100vw - 24px)*.4375),53vh)}}
+/* marinheiro inteiro, em pé perto do motor, olhando para a bandeira; o tubo da frente do bote cobre as pernas dele */
+.mvx__crew{left:94px;top:-16px;width:18.6px;z-index:81;transform-origin:50% 100%}
+.mvx__boatfront{position:absolute;left:60px;top:2px;width:200px;height:auto;max-width:none;z-index:82;pointer-events:none;animation:mvBob 4s ease-in-out infinite;transform-origin:50% 75%}
+.mvx__sitter{z-index:83}
+@media(prefers-reduced-motion:reduce){.mvx__boatfront{animation:none}}

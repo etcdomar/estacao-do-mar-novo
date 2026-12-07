@@ -38,6 +38,17 @@ window.addEventListener('scroll',function(){
   });
 },{passive:true});
 
+/* menu quase invisível quando a pessoa para de rolar (para ver o conteúdo embaixo dele); volta ao rolar ou ao passar o mouse */
+var ghostT=0,navHover=false;
+function ghostLater(){
+  clearTimeout(ghostT);nav.classList.remove('is-ghost');
+  ghostT=setTimeout(function(){ if(window.pageYOffset>140&&!menuOpen&&!navHover&&!nav.contains(document.activeElement)) nav.classList.add('is-ghost'); },1100);
+}
+window.addEventListener('scroll',ghostLater,{passive:true});
+nav.addEventListener('mouseenter',function(){navHover=true;clearTimeout(ghostT);nav.classList.remove('is-ghost')});
+nav.addEventListener('mouseleave',function(){navHover=false;ghostLater()});
+nav.addEventListener('focusin',function(){clearTimeout(ghostT);nav.classList.remove('is-ghost')});
+
 /* ---------- menu completo ---------- */
 function openMenu(){
   menuOpen=true;menu.classList.add('is-open');menuBtn.setAttribute('aria-expanded','true');
