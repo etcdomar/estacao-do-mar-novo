@@ -2176,3 +2176,51 @@ main{overflow-x:clip}
 .vgc__c{aspect-ratio:3/4}
 .vgc__soon{justify-self:center}
 .vgc__s[src*="eq-manta-capa"]{object-position:28% 50%}
+.vgc__loc{display:inline-flex;align-items:center;gap:5px}
+.vgc__loc span{display:inline-grid;color:var(--sun)}
+.vgc__loc svg{width:14px;height:14px}
+/* painel do mapa mais estreito: fotos em pé, sem corte lateral nem fundo desfocado */
+@media(min-width:1000px){
+.mapx{grid-template-columns:minmax(0,1fr) clamp(260px,20vw,320px)}
+.mapx__ph::before{display:none}
+.mapx__ph img{object-fit:cover!important;object-position:50% 40%!important}
+.mapx__cb{padding:16px 18px 18px;gap:8px}
+.mapx__cb>p:not(.mapx__tag){font-size:.86rem;line-height:1.5}
+.mapx__h{font-size:clamp(1.05rem,1.2vw,1.25rem)}
+}
+.mapx__soon{margin:6px 0 0!important;display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 14px;border-radius:999px;background:rgba(2,19,28,.6);border:1px solid rgba(39,228,238,.35);font:800 .7rem/1.25 var(--f-d)!important;letter-spacing:.06em;text-transform:uppercase;color:var(--cyan)!important;text-align:center}
+.mapx__cr{margin:0!important;font-size:.66rem!important;color:rgba(207,238,238,.55)!important;text-align:center}
+.mapx__soon{font-size:.62rem!important;letter-spacing:.03em;padding:9px 12px}
+
+/* setas "em breve" um pouco apagadas; nome + km clicáveis (08/12) */
+.mk-arrow__lb{pointer-events:auto;cursor:pointer}
+.mk-arrow:hover .mk-arrow__lb{border-color:#fff}
+.mk-arrow--soon{opacity:.72}
+.mk-arrow--soon:hover{opacity:1}
+/* Guaiúba: como funciona + mapinha vertical */
+.gcf{display:grid;gap:34px;align-items:center}
+.gcf__map{position:relative;border-radius:22px;overflow:hidden;border:1px solid rgba(39,228,238,.25);box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.mapa--mini{height:auto;aspect-ratio:3/4}
+.mapa--mini .mk-base__lb{display:block}
+.mapa--mini .mk-pt__lb{display:block;left:28px;right:auto}
+.gcf__txt .steps{margin-top:18px}
+.gcf__txt .steps b{display:block;color:#fff}
+@media(min-width:900px){.gcf{grid-template-columns:minmax(0,1fr) clamp(280px,28vw,360px);gap:56px}}
+@media(max-width:899px){.gcf__map{max-width:360px;width:100%;margin:0 auto}}
+
+/* bolhas "A Estação / Nossa Equipe" mais leves (08/12): forma só muda no PC e só quando aparece na tela; fundo sem "fixed" */
+.blob{animation:none;will-change:auto;contain:paint}
+@media(min-width:900px) and (hover:hover){.blob.is-vis{animation:morph 16s ease-in-out infinite alternate}.blob--b.is-vis{animation-duration:19s;animation-delay:-7s}}
+.flu__topo{background-attachment:scroll}
+.blob__media{inset:0}
+@media(prefers-reduced-motion:reduce){.blob.is-vis{animation:none}}
+/* Passeios: foto da proa do tamanho do texto (foto pequena, não ampliar demais) */
+@media(min-width:900px){.crin__g:has(.crin__m--fit){align-items:stretch}.crin__m--fit{display:flex;justify-content:center}.crin__m--fit .crin__a{width:auto!important;height:100%;max-height:560px;aspect-ratio:3/4!important;object-fit:cover}}
+@media(max-width:899px){.crin__m--fit .crin__a{width:min(100%,400px)!important;aspect-ratio:3/4!important;margin:0 auto;display:block}}
+/* Ilha do Mato: segundo bloco do "como funciona" */
+.ilg__h{margin-top:clamp(40px,5vw,64px)}
+@media(min-width:1000px){.clb__g.ilg{grid-template-columns:repeat(4,1fr)}}
+/* título principal sempre logo abaixo do menu (08/12): a regra compacta de notebook não pode empurrar o título para baixo do menu */
+.crsec.crfirst{padding-top:calc(var(--nav-h) + 22px)}
+@media(min-width:1000px){.crsec.crfirst{padding-top:134px}.crfirst__head{margin-bottom:18px}.crfirst__head .crumbs a{min-height:30px}}
+@media(min-width:1000px) and (max-width:1179px){.crsec.crfirst{padding-top:90px}}

@@ -3,7 +3,7 @@
   var el = document.getElementById('ctoMapa');
   function initMap() {
     if (!el || !window.L) return;
-    var BASE = [-24.017831, -46.28938];
+    var BASE = [-24.017831, -46.288852];
     var map = L.map(el, { scrollWheelZoom: false, zoomControl: true, attributionControl: true });
     // enquadra a enseada: Estação, Praia do Guaiúba, Museu e Ilha do Mato
     map.fitBounds([[-24.0262, -46.2972], [-24.0150, -46.2840]], { padding: [10, 10] });

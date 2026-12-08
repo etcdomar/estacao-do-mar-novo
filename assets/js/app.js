@@ -40,13 +40,19 @@ window.addEventListener('scroll',function(){
 
 /* menu quase invisível quando a pessoa para de rolar (para ver o conteúdo embaixo dele); volta ao rolar ou ao passar o mouse */
 var ghostT=0,navHover=false;
-function ghostLater(){
+var firstGhost=true;
+function ghostLater(ms){
   clearTimeout(ghostT);nav.classList.remove('is-ghost');
-  ghostT=setTimeout(function(){ if(window.pageYOffset>140&&!menuOpen&&!navHover&&!nav.contains(document.activeElement)) nav.classList.add('is-ghost'); },1100);
+  ghostT=setTimeout(function(){ if(!menuOpen&&!navHover&&!nav.contains(document.activeElement)){ nav.classList.add('is-ghost'); firstGhost=false; } },ms||350);
 }
-window.addEventListener('scroll',ghostLater,{passive:true});
+window.addEventListener('scroll',function(){ghostLater(350)},{passive:true});
+/* ao abrir a página: menu completo e, depois de ~2 s sem a pessoa mexer, fica quase invisível */
+ghostLater(2000);
+['pointermove','pointerdown','keydown','touchstart'].forEach(function(ev){
+  window.addEventListener(ev,function(){ if(firstGhost) ghostLater(2000); },{passive:true});
+});
 nav.addEventListener('mouseenter',function(){navHover=true;clearTimeout(ghostT);nav.classList.remove('is-ghost')});
-nav.addEventListener('mouseleave',function(){navHover=false;ghostLater()});
+nav.addEventListener('mouseleave',function(){navHover=false;ghostLater(600)});
 nav.addEventListener('focusin',function(){clearTimeout(ghostT);nav.classList.remove('is-ghost')});
 
 /* ---------- menu completo ---------- */
@@ -233,9 +239,14 @@ function scrollFx(){
   }
   var vw=function(){return window.innerWidth};
   // A Estação / Nossa Equipe: as formas flutuam devagar e a foto desliza dentro delas
+  // versão leve: no celular fica parada; no PC só anima enquanto a seção aparece na tela
+  var bigScreen=window.matchMedia('(min-width:900px) and (hover:hover)').matches;
   $$('.blob').forEach(function(b,i){
-    gsap.to(b,{y:i?-14:14,duration:4.5+i,ease:'sine.inOut',yoyo:true,repeat:-1});
-    gsap.fromTo($('.blob__media img',b),{yPercent:-5},{yPercent:5,ease:'none',scrollTrigger:{trigger:b,start:'top bottom',end:'bottom top',scrub:true}});
+    if(!bigScreen)return;
+    var fl=gsap.to(b,{y:i?-14:14,duration:4.5+i,ease:'sine.inOut',yoyo:true,repeat:-1,paused:true});
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){es.forEach(function(e){b.classList.toggle('is-vis',e.isIntersecting);e.isIntersecting?fl.play():fl.pause()})},{rootMargin:'80px'}).observe(b);
+    }else{b.classList.add('is-vis');fl.play()}
   });
   // tubarão-baleia parado ao lado de "Contatos", só com um leve balanço
   if($('.ft__h .shark'))gsap.to('.ft__h .shark',{y:-5,duration:2.8,ease:'sine.inOut',yoyo:true,repeat:-1});  var g=$('.gauge'),d=$('.gauge__d');
