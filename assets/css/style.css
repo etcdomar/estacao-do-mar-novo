@@ -2037,3 +2037,31 @@ main{overflow-x:clip}
 .mvx__boatfront{position:absolute;left:60px;top:2px;width:200px;height:auto;max-width:none;z-index:82;pointer-events:none;animation:mvBob 4s ease-in-out infinite;transform-origin:50% 75%}
 .mvx__sitter{z-index:83}
 @media(prefers-reduced-motion:reduce){.mvx__boatfront{animation:none}}
+/* Laje 08/12: mapa mais baixo (sem o mar vazio embaixo), seta Santos/Guarujá em pílula, níveis verde-claro/amarelo/laranja */
+.ljm{aspect-ratio:1200/740}
+@media(max-width:700px){.ljm::before{padding-top:61.7%}}
+.ljm .ljm__name{top:64.4%}
+.ljm .ljm__sl{left:2.2%;top:auto;bottom:4%;display:flex;align-items:center;gap:9px;padding:8px 14px 8px 10px;border-radius:99px;background:rgba(2,19,28,.72);border:1px solid rgba(255,210,63,.55);box-shadow:0 10px 24px -10px rgba(0,0,0,.8);color:#ffd23f;opacity:1;letter-spacing:.06em;font-size:clamp(.6rem,.95vw,.82rem);line-height:1.1;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.ljm .ljm__sl svg{flex:none;display:block}
+.ljm .ljm__sl small{margin-top:3px}
+@media(max-width:599px){.ljm .ljm__sl{padding:5px 10px 5px 7px;gap:6px}.ljm .ljm__sl svg{width:14px;height:14px}}
+.ljm__pt{--ring:#a6f08c}
+.ljm__pt--l2{--ring:#ffd23f}
+.ljm__pt--l3{--ring:#ff9a1f}
+.ljm__lv{background:#a6f08c;color:#02131c}
+.ljm__lv--2{background:#ffd23f;color:#02131c}
+.ljm__lv--3{background:#ff9a1f;color:#02131c}
+
+/* Laje 08/12 (2): mapa mais largo. Os pontos ficam no "miolo" de 960 px da arte; --ox/--sx convertem para a largura total */
+.ljm{--ox:14.1791%;--sx:.716418;aspect-ratio:1340/621.6}
+@media(min-width:701px){.ljm{width:min(100%,calc((100svh - 215px)*1340/621.6));margin-left:auto;margin-right:auto}}
+.ljm .ljm__name{left:calc(var(--ox) + 58% * var(--sx));top:63.7%}
+@media(max-width:700px){.ljm{--ox:0%;--sx:1;aspect-ratio:auto}.ljm::before{padding-top:64.75%}}
+/* Laje 08/12 (3): nível 3 vermelho; contorno branco entre a bandeira e a faixa do nível */
+.ljm__pt--l3{--ring:#ff2e3b}
+.ljm__lv--3{background:#ff2e3b;color:#fff}
+.ljm__flag{box-shadow:0 0 0 2px #fff,0 0 0 5px var(--ring,#a6f08c),0 6px 14px rgba(0,0,0,.55)}
+.ljm__pt::before{inset:-10px}
+/* Laje 08/12 (4): o próprio botão tem a cor do nível, com a faixa branca na diagonal (sem anel em volta) */
+.ljm__flag{background:linear-gradient(135deg,var(--ring,#a6f08c) 0 40%,#fff 40% 60%,var(--ring,#a6f08c) 60%);box-shadow:0 0 0 1.5px rgba(2,19,28,.65),0 6px 14px rgba(0,0,0,.55)}
+.ljm__pt::before{inset:-6px}

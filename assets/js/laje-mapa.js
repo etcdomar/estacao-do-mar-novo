@@ -4,31 +4,31 @@
    descrição confiável, d fica vazio e o balão mostra só profundidade e nível. */
 (function () {
   var P = [
-    { n: 'Calhaus', s: 'l', x: 46.6, y: 15, z: '8 – 26 m', l: 1,
+    { n: 'Calhaus', s: 'l', x: 46.6, y: 15.5, z: '8 – 26 m', l: 2,
       d: 'Formação rochosa a cerca de 2 milhas da Laje, com cardumes, tartarugas e lagostas.' },
-    { n: 'Calhaus “lado de fora”', s: 'r', x: 53.3, y: 13.6, z: '8 – 42 m', l: 2,
+    { n: 'Calhaus “lado de fora”', s: 'r', x: 53.3, y: 13.8, z: '8 – 42 m', l: 3,
       d: 'O lado externo dos Calhaus, mais fundo, com lajes e blocos de pedra. Chance de peixes maiores e cardumes passando. Pode ter correnteza.' },
-    { n: 'Túnel dos Calhaus', s: 'r', x: 51.9, y: 17.4, z: '8 – 18 m', l: 1,
+    { n: 'Túnel dos Calhaus', s: 'r', x: 51.9, y: 18.3, z: '8 – 18 m', l: 2,
       d: 'Uma passagem em forma de “U” com um arco no centro. A profundidade varia bastante, então pede bom controle de flutuabilidade e mar calmo.' },
-    { n: 'Ponta Leste', s: 'tl', x: 30.6, y: 40.6, z: '6 – 30 m', l: 1,
+    { n: 'Ponta Leste', s: 'tl', x: 30.6, y: 46.0, z: '6 – 30 m', l: 1,
       d: 'No caminho até o fundo é comum ver raias, garoupas grandes e, às vezes, até o mero. Perto da superfície, muitas tartarugas e cardumes.' },
-    { n: 'Boca da Baleia', s: 'r', x: 33.3, y: 39.6, z: '6 – 35 m', l: 2,
+    { n: 'Boca da Baleia', s: 'r', x: 33.3, y: 44.8, z: '6 – 35 m', l: 2,
       d: 'Uma fenda de cerca de 50 m na rocha, cheia de peixes, cardumes e tartarugas. Pode ter muita ondulação, por isso só é feito com o mar em ótimas condições.' },
-    { n: 'Naufrágio do Moréia', s: 'r', x: 32, y: 45.4, z: '15 – 22 m', l: 1, wreck: true,
+    { n: 'Naufrágio do Moréia', s: 'r', x: 32, y: 51.6, z: '15 – 22 m', l: 1, wreck: true,
       d: 'Barco de pesca de ferro com cerca de 15 m, afundado em 1995 para virar recife artificial. Coberto de anêmonas e gorgônias, com garoupas, sargos e salemas. Não se entra na estrutura.' },
-    { n: 'Parcel do Brilhante', s: 'b', x: 15.6, y: 45.6, z: '14 – 35 m', l: 3, d: '' },
-    { n: 'Parcel do Bandolim', s: 'r', x: 10.2, y: 59.7, z: '26 – 37 m', l: 3, d: '' },
-    { n: 'Paredão', s: 'r', x: 58.1, y: 48.4, z: 'até 35 m', l: 2,
+    { n: 'Parcel do Brilhante', s: 'b', x: 15.6, y: 51.9, z: '14 – 35 m', l: 3, d: 'Parcel afastado da Laje, ainda não visitamos este ponto, mas em breve faremos expedições de exploração (modo ‘the search’) para este ponto de mergulho.' },
+    { n: 'Parcel do Bandolim', s: 'r', x: 10.2, y: 68.7, z: '26 – 37 m', l: 3, d: 'Parcel afastado da Laje, ainda não visitamos este ponto, mas em breve faremos expedições de exploração (modo ‘the search’) para este ponto de mergulho.' },
+    { n: 'Paredão', s: 'r', x: 58.1, y: 55.2, z: 'até 35 m', l: 2,
       d: 'Uma parede quase vertical, com o topo raso e o fundo passando dos 35 m. Por volta dos 16 m, uma fenda serve de abrigo para os peixes. Mergulho à deriva, com tartarugas e cardumes.' },
-    { n: 'Portinho', s: 'b', x: 47.2, y: 58.1, z: '6 – 21 m', l: 1,
+    { n: 'Portinho', s: 'b', x: 47.2, y: 66.8, z: '6 – 21 m', l: 1,
       d: 'A parte mais abrigada da Laje, onde os barcos ficam. Pedras e recifes descendo até o fundo de areia, navegação fácil e tartarugas por perto. Ideal para quem está começando.' },
-    { n: 'Parcel das Âncoras', s: 'r', x: 62.3, y: 74.7, z: '24 – 42 m', l: 2,
+    { n: 'Parcel das Âncoras', s: 'l', x: 62.3, y: 86.6, z: '24 – 42 m', l: 2,
       d: 'Formação rochosa cheia de âncoras de pesca perdidas, com garoupas grandes e cardumes. Fora da proteção da ilha, pode ter correnteza: para mergulhadores experientes.' },
-    { n: 'Piscinas', s: 't', x: 73.8, y: 71.2, z: 'até 35 m', l: 2,
+    { n: 'Piscinas', s: 't', x: 73.8, y: 82.4, z: 'até 35 m', l: 2,
       d: 'Começa raso e passa dos 35 m. Um dos pontos com mais cardumes e tartarugas, mas pede boa orientação debaixo d’água e pode ter correnteza.' },
-    { n: 'Parcel Novo', s: 'l', x: 90.8, y: 48.1, z: '26 – 45 m', l: 3,
+    { n: 'Parcel Novo', s: 'l', x: 90.8, y: 54.9, z: '26 – 45 m', l: 3,
       d: 'Começa por volta dos 26 m e passa dos 40 m, sem abrigo e com correnteza. Pouco mergulhado, só para mergulhadores muito experientes.' },
-    { n: 'Parcel de Sudoeste', s: 'b', x: 90.8, y: 70.3, z: '7 – 42 m', l: 3,
+    { n: 'Parcel de Sudoeste', s: 'r', x: 90.8, y: 81.3, z: '7 – 42 m', l: 3,
       d: 'A cerca de 400 m da Laje, começa raso e chega aos 42 m. A navegação é mais simples, mas depende de boas condições de mar.' }
   ];
   var LV = { 1: 'Nível 1', 2: 'Nível 2', 3: 'Nível 3' };
@@ -38,7 +38,7 @@
   var layer = box.querySelector('.ljm__pts');
   var tip = box.querySelector('.ljm__tip');
   layer.innerHTML = P.map(function (p, i) {
-    return '<button type="button" class="ljm__pt ljm__pt--l' + p.l + ' ljm__pt--' + (p.s || 'r') + '" style="left:' + p.x + '%;top:' + p.y + '%" data-i="' + i + '" aria-label="' + p.n + ', ' + p.z + ', ' + LV[p.l] + '">' +
+    return '<button type="button" class="ljm__pt ljm__pt--l' + p.l + ' ljm__pt--' + (p.s || 'r') + '" style="left:calc(var(--ox) + ' + p.x + '% * var(--sx));top:' + p.y + '%" data-i="' + i + '" aria-label="' + p.n + ', ' + p.z + ', ' + LV[p.l] + '">' +
       '<span class="ljm__flag" aria-hidden="true"></span><span class="ljm__lb" aria-hidden="true">' + p.n + '</span></button>';
   }).join('');
 
@@ -53,7 +53,7 @@
     tip.hidden = false;
     // posiciona o balão ao lado do ponto, sem sair do mapa
     var bw = box.clientWidth, bh = box.clientHeight;
-    var px = p.x / 100 * bw, py = p.y / 100 * bh;
+    var el = box.querySelector('.ljm__pt[data-i="' + i + '"]'), px = el ? el.offsetLeft : p.x / 100 * bw, py = el ? el.offsetTop : p.y / 100 * bh;
     var tw = tip.offsetWidth, th = tip.offsetHeight, gap = 18;
     var left, top;
     box.style.marginBottom = '';
