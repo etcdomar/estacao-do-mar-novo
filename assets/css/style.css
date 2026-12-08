@@ -584,9 +584,9 @@ textarea.fld{resize:vertical;min-height:96px}
 /* A Estação / Nossa Equipe: linhas de profundidade de carta náutica no fundo.
    Ficam presas à tela (fixed), então a seção e as duas ondas mostram o mesmo desenho alinhado,
    e as linhas só somem no recorte das ondas que separam as seções. */
-.flu__topo{position:absolute;inset:0;z-index:-1;background:url(../img/contornos.svg) center/cover no-repeat fixed;pointer-events:none}
+.flu__topo{position:absolute;inset:0;z-index:-1;background:url(../img/contornos.svg?v=2) center/cover no-repeat fixed;pointer-events:none}
 .wave{container-type:inline-size}
-.wave__topo{position:absolute;inset:0;pointer-events:none;background:url(../img/contornos.svg) center/cover no-repeat fixed;animation:wvm 16s linear infinite}
+.wave__topo{position:absolute;inset:0;pointer-events:none;background:url(../img/contornos.svg?v=2) center/cover no-repeat fixed;animation:wvm 16s linear infinite}
 .wave__topo--b{-webkit-mask:url(../img/onda-baixo.svg) 0 0/100cqw 100% repeat-x;mask:url(../img/onda-baixo.svg) 0 0/100cqw 100% repeat-x}
 .wave__topo--t{-webkit-mask:url(../img/onda-cima.svg) 0 0/100cqw 100% repeat-x;mask:url(../img/onda-cima.svg) 0 0/100cqw 100% repeat-x}
 @keyframes wvm{to{-webkit-mask-position:-100cqw 0;mask-position:-100cqw 0}}
@@ -615,7 +615,7 @@ textarea.fld{resize:vertical;min-height:96px}
 /* ===== rodapé novo (ft2): fundo do mar escuro, linhas de profundidade, chamada para o WhatsApp ===== */
 .ft2{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(60% 50% at 15% 0%,rgba(0,80,104,.45),transparent 70%),radial-gradient(50% 45% at 90% 100%,rgba(0,176,176,.16),transparent 70%),var(--abyss);color:#cfeeee;padding:clamp(28px,3.5vw,48px) 0 96px}
 @media(min-width:900px){.ft2{padding-bottom:28px}}
-.ft2__topo{position:absolute;inset:0;z-index:-1;background:url(../img/contornos.svg) center/cover no-repeat fixed;opacity:.8;pointer-events:none}
+.ft2__topo{position:absolute;inset:0;z-index:-1;background:url(../img/contornos.svg?v=2) center/cover no-repeat fixed;opacity:.8;pointer-events:none}
 .ft2__cta{position:relative;display:flex;align-items:center;justify-content:space-between;gap:28px;padding:clamp(24px,3vw,40px) clamp(22px,3.4vw,48px);border-radius:28px;background:linear-gradient(120deg,rgba(0,80,104,.55),rgba(4,56,74,.35));border:1px solid rgba(39,228,238,.22);box-shadow:0 30px 70px -40px rgba(0,0,0,.8);backdrop-filter:blur(6px);overflow:hidden}
 .ft2__cta .shark{position:absolute;right:clamp(250px,26vw,330px);top:14px;width:120px;opacity:.5;pointer-events:none}
 .ft2__cta-txt{display:grid;gap:10px;position:relative}
@@ -1655,8 +1655,8 @@ main{overflow-x:clip}
 .bnh__pol,.bnh__pol:hover{transform:rotate(3deg);transition:none}
 .bno__l b{color:var(--yel)}
 /* linhas de profundidade contínuas: seções de cor lisa também mostram os contornos (como as ondas e o rodapé) */
-.crsec--abyss:not(.crbgf),.crsec--deep:not(.crbgf),.crsec--deep2:not(.crbgf):not(.crfirst),.clx{background-image:url(../img/contornos.svg);background-position:center;background-size:cover;background-repeat:no-repeat;background-attachment:fixed}
-.clb{background:url(../img/contornos.svg) center/cover no-repeat fixed,radial-gradient(55% 60% at 80% 20%,rgba(0,80,104,.35),transparent 70%),var(--abyss)}
+.crsec--abyss:not(.crbgf),.crsec--deep:not(.crbgf),.crsec--deep2:not(.crbgf):not(.crfirst),.clx{background-image:url(../img/contornos.svg?v=2);background-position:center;background-size:cover;background-repeat:no-repeat;background-attachment:fixed}
+.clb{background:url(../img/contornos.svg?v=2) center/cover no-repeat fixed,radial-gradient(55% 60% at 80% 20%,rgba(0,80,104,.35),transparent 70%),var(--abyss)}
 @media(max-width:899px){.crsec--abyss:not(.crbgf),.crsec--deep:not(.crbgf),.crsec--deep2:not(.crbgf):not(.crfirst),.clx,.clb{background-image:none}.clb{background:radial-gradient(55% 60% at 80% 20%,rgba(0,80,104,.35),transparent 70%),var(--abyss)}}
 /* vídeo do batismo: em tela cheia continua vertical, sem cortar */
 .btv__v:fullscreen{object-fit:contain;border-radius:0;aspect-ratio:auto;width:100%;height:100%;background:#000}
@@ -1802,7 +1802,7 @@ main{overflow-x:clip}
 .ljm .ljm__name{left:58%;top:55.5%;transform:translate(-50%,-50%) rotate(33deg);color:rgba(2,19,28,.55);text-shadow:0 1px 0 rgba(255,255,255,.35)}
 
 /* ===== Museu v2: animação 3D integrada ao fundo de linhas, lista das esculturas e imprensa ===== */
-.mvx{position:relative;padding:clamp(70px,9vw,110px) 0 clamp(40px,5vw,70px);background:var(--abyss) url(../img/contornos.svg) center/cover no-repeat fixed}
+.mvx{position:relative;padding:clamp(70px,9vw,110px) 0 clamp(40px,5vw,70px);background:var(--abyss) url(../img/contornos.svg?v=2) center/cover no-repeat fixed}
 .mvx__stick{position:relative;outline:none}
 .mvx__top{position:relative;text-align:center;margin-bottom:clamp(8px,1.5vw,18px)}
 .mvx__top .h2{margin:0;font-size:clamp(1.35rem,2.8vw,2.3rem)}
@@ -2211,7 +2211,6 @@ main{overflow-x:clip}
 /* bolhas "A Estação / Nossa Equipe" mais leves (08/12): forma só muda no PC e só quando aparece na tela; fundo sem "fixed" */
 .blob{animation:none;will-change:auto;contain:paint}
 @media(min-width:900px) and (hover:hover){.blob.is-vis{animation:morph 16s ease-in-out infinite alternate}.blob--b.is-vis{animation-duration:19s;animation-delay:-7s}}
-.flu__topo{background-attachment:scroll}
 .blob__media{inset:0}
 @media(prefers-reduced-motion:reduce){.blob.is-vis{animation:none}}
 /* Passeios: foto da proa do tamanho do texto (foto pequena, não ampliar demais) */
@@ -2235,3 +2234,92 @@ main{overflow-x:clip}
 }
 @media(min-width:900px){.ilm>.ilm__b{gap:10px}.ilm>.ilm__b .btn{padding-inline:14px}}
 .pbr .pbr__route{margin-top:clamp(18px,2vw,26px)}
+/* Quem somos (PC): menos espaço sob o menu, seção centralizada e foto mais para o centro */
+@media(min-width:1000px){
+  .qsh{padding-top:170px;padding-bottom:50px}
+  .qsh__g{align-items:center}
+  .qsh__ph{justify-self:center;margin-top:0}
+  .qsh .lead{max-width:none}
+}
+/* Equipe (PC): cartões um pouco mais largos e etiquetas mais compactas, para os cartões ficarem menos altos */
+@media(min-width:1000px){.eqc{width:384px;padding-left:24px;padding-right:24px}.eqc__tags{gap:5px}.eqc__tags li{padding:5px 10px;font-size:.75rem}}
+
+/* Emendas entre seções (08/12): os brilhos de fundo somem perto das ondas, para não criar uma faixa de cor
+   e as linhas de profundidade seguirem contínuas de uma seção para a outra */
+:root{--fade-ed:linear-gradient(180deg,#02131c 0,rgba(2,19,28,0) 160px,rgba(2,19,28,0) calc(100% - 160px),#02131c 100%)}
+.qsh{background:var(--fade-ed),radial-gradient(60% 55% at 85% 30%,rgba(0,80,104,.45),transparent 70%),radial-gradient(50% 45% at 5% 90%,rgba(0,176,176,.14),transparent 70%),var(--abyss)}
+.qseq{background:var(--fade-ed),radial-gradient(60% 55% at 85% 20%,rgba(0,80,104,.4),transparent 70%),var(--abyss)}
+.qsdo{background:var(--fade-ed),radial-gradient(60% 50% at 15% 20%,rgba(0,80,104,.35),transparent 70%),var(--abyss)}
+.pqa{background:var(--fade-ed),radial-gradient(55% 60% at 15% 30%,rgba(0,80,104,.35),transparent 70%),var(--abyss)}
+.ft2{background:linear-gradient(180deg,#02131c 0,rgba(2,19,28,0) 160px),radial-gradient(60% 50% at 15% 0%,rgba(0,80,104,.45),transparent 70%),radial-gradient(50% 45% at 90% 100%,rgba(0,176,176,.16),transparent 70%),var(--abyss)}
+.ft2__topo{opacity:1}
+.clb{background:url(../img/contornos.svg?v=2) center/cover no-repeat fixed,var(--fade-ed),radial-gradient(55% 60% at 80% 20%,rgba(0,80,104,.35),transparent 70%),var(--abyss)}
+@media(max-width:899px){.clb{background:var(--fade-ed),radial-gradient(55% 60% at 80% 20%,rgba(0,80,104,.35),transparent 70%),var(--abyss)}}
+.pg::before{-webkit-mask:linear-gradient(180deg,transparent 0,#000 160px,#000 calc(100% - 160px),transparent 100%);mask:linear-gradient(180deg,transparent 0,#000 160px,#000 calc(100% - 160px),transparent 100%)}
+.crfirst__bg{-webkit-mask:linear-gradient(180deg,#000 calc(100% - 140px),transparent);mask:linear-gradient(180deg,#000 calc(100% - 140px),transparent)}
+
+/* ================================================================
+   LINHAS DE PROFUNDIDADE = FUNDO ÚNICO DO SITE (08/12)
+   Uma camada só, presa à tela, atrás de tudo. As seções ficam por cima com cores
+   translúcidas (o mesmo tom de antes, somado ao fundo escuro), então as linhas aparecem
+   em todas as seções, claras e escuras, sem cópias que se desencontram ao rolar.
+   ================================================================ */
+:root{
+  --t-deep2:rgba(8,125,159,.35);   /* = #04384a sobre o fundo escuro */
+  --t-deep:rgba(0,193,245,.35);    /* = #005068 */
+  --t-navy:rgba(11,85,114,.35);    /* = #052a3a */
+  --edge:linear-gradient(180deg,transparent 0,#000 150px,#000 calc(100% - 150px),transparent 100%);
+  --edge-par:linear-gradient(180deg,transparent 7%,#000 calc(7% + 150px),#000 calc(93% - 150px),transparent 93%);
+}
+html{background:#02131c}
+body{background:transparent}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url(../img/contornos.svg?v=2) center/cover no-repeat}
+
+/* cópias antigas das linhas: fora */
+.flu__topo,.wave__topo,.ft2__topo{display:none!important}
+.crsec--abyss,.crsec--deep,.crsec--deep2,.clx,.mvx{background-image:none!important}
+
+/* seções escuras: transparentes (mostram o fundo do site) */
+.crsec--abyss,.clx,.mvx,.pqc,.hero,.phero,.flu,.fb,.eqf,.qsh,.qseq,.qsdo,.pqa,.clb,.clb--mid{background:transparent!important}
+.ft2{background:radial-gradient(50% 45% at 90% 100%,rgba(0,176,176,.16),transparent 70%)!important}
+/* seções azul-claras e médias: o mesmo tom, translúcido */
+.crsec--deep2,.qsst,.qsqs,.eqcta,.clc,.pqp,.pg,.cur{background:var(--t-deep2)!important}
+.crsec--deep,.qsci,.clg,.sim{background:var(--t-deep)!important}
+.s70{background:var(--t-navy)!important}
+
+/* fotos de fundo das seções: somem suavemente nas bordas (em vez de faixas de cor opaca por cima) */
+.sec::before,.sec::after,.sp::before,.sp::after{display:none!important}
+.shade,.qsst::after,.eqcta::after,.crfirst__bg{-webkit-mask:var(--edge);mask:var(--edge)}
+.par,.qsst__bg,.eqcta__bg{-webkit-mask:var(--edge-par);mask:var(--edge-par)}
+.slide__media{background:transparent!important}
+.slide__media::after{background:linear-gradient(180deg,rgba(2,19,28,.5) 0,rgba(2,19,28,0) 24%)!important}
+.slide__media img,.slide__media picture{-webkit-mask:linear-gradient(180deg,#000 55%,transparent 100%);mask:linear-gradient(180deg,#000 55%,transparent 100%)}
+
+/* ondas: duas metades que se encaixam (cor de cima / cor de baixo), translúcidas como as seções */
+.wave{background:transparent!important;--wt:transparent;--wb:transparent}
+.wave__t{display:none!important}
+.wave::before,.wave::after{content:"";position:absolute;inset:0;pointer-events:none;animation:wvm 16s linear infinite}
+.wave::before{background:var(--wt);-webkit-mask:url(../img/onda-cima.svg) 0 0/100cqw 100% repeat-x;mask:url(../img/onda-cima.svg) 0 0/100cqw 100% repeat-x}
+.wave::after{background:var(--wb);-webkit-mask:url(../img/onda-baixo.svg) 0 0/100cqw 100% repeat-x;mask:url(../img/onda-baixo.svg) 0 0/100cqw 100% repeat-x}
+.wave[style*="--prev:#04384a"]{--wt:var(--t-deep2)}
+.wave[style*="--prev:#005068"]{--wt:var(--t-deep)}
+.wave[style*="--prev:#052a3a"]{--wt:var(--t-navy)}
+.wave[style*="--next:#04384a"]{--wb:var(--t-deep2)}
+.wave[style*="--next:#005068"]{--wb:var(--t-deep)}
+.wave[style*="--next:#052a3a"]{--wb:var(--t-navy)}
+@media(prefers-reduced-motion:reduce){.wave::before,.wave::after{animation:none}}
+.wave{container-type:inline-size}
+.wave{margin-top:0!important}
+.clb[style*="--deep2"]{background:var(--t-deep2)!important}
+.slide__media picture{background:transparent!important}
+
+/* Início: carrossel e 71% voltam a ser opacos, cobrindo as linhas; as linhas começam em "A Estação" */
+.hero{background:var(--abyss)!important}
+.hero .slide__media{background:#052a3a!important}
+.hero .slide__media::after{background:linear-gradient(180deg,rgba(2,19,28,.5) 0,rgba(2,19,28,0) 24%,rgba(2,19,28,0) 55%,var(--abyss) 100%)!important}
+.hero .slide__media img,.hero .slide__media picture{-webkit-mask:none;mask:none}
+.hero+.wave{--wt:var(--abyss);--wb:var(--navy)}
+.s70{background:var(--navy)!important}
+.s70 .par,.s70 .shade{-webkit-mask:none;mask:none}
+.s70::before,.s70::after{display:block!important}
+.s70+.wave{--wt:var(--navy)}
