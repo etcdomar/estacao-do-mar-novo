@@ -2291,9 +2291,6 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 .sec::before,.sec::after,.sp::before,.sp::after{display:none!important}
 .shade,.qsst::after,.eqcta::after,.crfirst__bg{-webkit-mask:var(--edge);mask:var(--edge)}
 .par,.qsst__bg,.eqcta__bg{-webkit-mask:var(--edge-par);mask:var(--edge-par)}
-.slide__media{background:transparent!important}
-.slide__media::after{background:linear-gradient(180deg,rgba(2,19,28,.5) 0,rgba(2,19,28,0) 24%)!important}
-.slide__media img,.slide__media picture{-webkit-mask:linear-gradient(180deg,#000 55%,transparent 100%);mask:linear-gradient(180deg,#000 55%,transparent 100%)}
 
 /* ondas: duas metades que se encaixam (cor de cima / cor de baixo), translúcidas como as seções */
 .wave{background:transparent!important;--wt:transparent;--wb:transparent}
@@ -2311,13 +2308,9 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 .wave{container-type:inline-size}
 .wave{margin-top:0!important}
 .clb[style*="--deep2"]{background:var(--t-deep2)!important}
-.slide__media picture{background:transparent!important}
 
 /* Início: carrossel e 71% voltam a ser opacos, cobrindo as linhas; as linhas começam em "A Estação" */
 .hero{background:var(--abyss)!important}
-.hero .slide__media{background:#052a3a!important}
-.hero .slide__media::after{background:linear-gradient(180deg,rgba(2,19,28,.5) 0,rgba(2,19,28,0) 24%,rgba(2,19,28,0) 55%,var(--abyss) 100%)!important}
-.hero .slide__media img,.hero .slide__media picture{-webkit-mask:none;mask:none}
 .hero+.wave{--wt:var(--abyss);--wb:var(--navy)}
 .s70{background:var(--navy)!important}
 .s70 .par,.s70 .shade{-webkit-mask:none;mask:none}
