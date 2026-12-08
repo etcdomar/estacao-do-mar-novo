@@ -2224,3 +2224,14 @@ main{overflow-x:clip}
 .crsec.crfirst{padding-top:calc(var(--nav-h) + 22px)}
 @media(min-width:1000px){.crsec.crfirst{padding-top:134px}.crfirst__head{margin-bottom:18px}.crfirst__head .crumbs a{min-height:30px}}
 @media(min-width:1000px) and (max-width:1179px){.crsec.crfirst{padding-top:90px}}
+
+/* Ilha do Mato: carrossel alinhado ao topo do texto e botões embaixo dele */
+.ilm .ilm__b{margin-top:0}
+@media(min-width:900px){
+  .crin__g.ilm{grid-template-areas:"car txt" "btn txt";grid-template-rows:auto 1fr;align-items:start;row-gap:22px}
+  .ilm>.ljc{grid-area:car;align-self:start}
+  .ilm>.crin__txt{grid-area:txt}
+  .ilm>.ilm__b{grid-area:btn;justify-content:center;align-self:start}
+}
+@media(min-width:900px){.ilm>.ilm__b{gap:10px}.ilm>.ilm__b .btn{padding-inline:14px}}
+.pbr .pbr__route{margin-top:clamp(18px,2vw,26px)}
