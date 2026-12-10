@@ -2504,3 +2504,20 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 .bd-sq span{font-size:.58rem}
 .bd-sq svg{width:16px;height:16px}
 .bd-ft__l>s{margin-bottom:12px}
+/* loja: botões de tamanho com preço (finger spool 15/30 m) */
+.lj-sz{display:flex;gap:6px;flex-wrap:wrap}
+.lj-sz__b{font:700 .75rem/1 var(--f-b,inherit);padding:6px 12px;border-radius:999px;border:1.5px solid rgba(255,255,255,.35);background:transparent;color:#cfe9ee;cursor:pointer}
+.lj-sz__b.is-on{background:var(--sun);border-color:var(--sun);color:#0d2a4a}
+.lj-logos img[alt="Atlas"]{height:34px}
+.lj-top{padding-bottom:18px!important}.lj-top+.lj-sec{padding-top:14px}
+/* loja: filtros mais abaixo (perto de Máscaras) e alaranjados */
+.lj-nav{margin-top:48px}
+.lj-top{padding-bottom:6px!important}.lj-top+.lj-sec{padding-top:10px}
+.lj-nav a{border-color:var(--sun);background:rgba(255,122,26,.16);color:#fff}
+.lj-nav a:hover{background:var(--sun);color:#0d2a4a}
+/* loja: filtros no meio entre o aviso e Máscaras, com rótulo */
+.lj-nav{margin-top:30px;align-items:center}
+.lj-top{padding-bottom:16px!important}.lj-top+.lj-sec{padding-top:14px}
+.lj-nav__l{font:800 .8rem/1 var(--f-b);letter-spacing:.12em;text-transform:uppercase;color:var(--sun);margin-right:4px}
+/* bundle: frase de sugestão maior */
+@media(min-width:1000px){.bd-sug{font-size:.9rem;letter-spacing:.06em;white-space:normal}}
