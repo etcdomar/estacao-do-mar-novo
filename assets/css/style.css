@@ -2468,3 +2468,25 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 @media(max-width:600px){.bd-art--2l .bd-art__i{width:calc(min(64px,330px / var(--n)))}}
 .bd-art--2l{height:200px;padding-top:40px;justify-content:flex-start}
 @media(min-width:601px){.bd-art{height:200px}}
+/* bundle: rodapé do cartão com botão quadrado */
+@media(min-width:601px){.bd-art{height:170px}}
+.bd-ft{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-top:auto;padding-top:10px;border-top:1px solid rgba(39,228,238,.18)}
+.bd-ft span{display:block;font:700 .66rem/1.2 var(--f-b);letter-spacing:.12em;text-transform:uppercase;color:#9fd3dc;margin-bottom:4px}
+.bd-ft__l>s{display:block;color:#8fb3bb;font-size:1rem}
+.bd-ft__r{text-align:right;display:flex;flex-direction:column;align-items:flex-end}
+.bd-ft__r>b{font:800 1.55rem/1 var(--f-d);color:var(--sun)}
+.bd-ft .bd-parc{margin:8px 0 6px}
+.bd-ft .bd-eco{align-self:flex-end}
+.bd-ft .bd-nota{margin:6px 0 0}
+.bd-sq{margin-top:10px;width:96px;height:96px;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;text-decoration:none;background:var(--sun);color:#2a1200;box-shadow:0 10px 24px -10px rgba(255,122,26,.8);transition:transform .2s,filter .2s}
+.bd-sq:hover{transform:translateY(-2px);filter:brightness(1.07)}
+.bd-sq span{margin:0;color:#2a1200;font:800 .66rem/1.15 var(--f-b);letter-spacing:.06em}
+/* 2 fileiras: completo em cima, avançado embaixo, no mesmo espaço */
+.bd-art--2l{height:170px;padding-top:12px;gap:2px;justify-content:center}
+.bd-art--2l .bd-art__i{width:calc(min(76px,500px / var(--n)));margin-left:calc(-1 * min(20px,130px / var(--n)))}
+.bd-art--2l .bd-art__r .bd-art__i:first-child{margin-left:0}
+.bd-art--2l .bd-art__tag{top:auto;bottom:12px}
+@media(max-width:600px){.bd-art--2l{height:150px}.bd-art--2l .bd-art__i{width:calc(min(62px,380px / var(--n)))}}
+.bd-art--2l .bd-art__i{width:calc(min(70px,440px / var(--n)));margin-left:calc(-1 * min(20px,130px / var(--n)))}
+.bd-art--2l .bd-art__r .bd-art__i:first-child{margin-left:0}
+.bd-art--2l .bd-art__tag{z-index:30;bottom:10px;right:10px}
