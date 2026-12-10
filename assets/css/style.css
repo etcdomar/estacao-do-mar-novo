@@ -2493,3 +2493,14 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 .bd-sq{background:#25D366;color:#063b1c;box-shadow:0 10px 24px -10px rgba(37,211,102,.8);width:100px;height:64px;gap:3px;border-radius:14px}
 .bd-sq span{color:#063b1c;font-size:.62rem}
 .bd-sq svg{width:18px;height:18px}
+/* bundle: botão verde mais claro, brilho no hover (igual aos cards de cursos) e alinhado com "Você economiza" */
+.bd-ft{align-items:stretch}
+.bd-ft__l{display:flex;flex-direction:column;align-items:flex-start}
+.bd-sq{margin-top:auto;position:relative;overflow:hidden;background:#3ee07f;box-shadow:0 10px 24px -10px rgba(62,224,127,.8)}
+.bd-sq::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.55) 50%,transparent 60%);transform:translateX(-120%);transition:transform .9s ease;pointer-events:none}
+.bd-sq:hover::after{transform:translateX(120%)}
+@media(min-width:1000px){.bd-sug{letter-spacing:.08em;font-size:.7rem}}@media(min-width:1240px){.bd-sug{white-space:nowrap}}
+.bd-sq{width:90px;height:54px;border-radius:12px;gap:2px}
+.bd-sq span{font-size:.58rem}
+.bd-sq svg{width:16px;height:16px}
+.bd-ft__l>s{margin-bottom:12px}
