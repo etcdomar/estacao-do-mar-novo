@@ -2521,3 +2521,8 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 .lj-nav__l{font:800 .8rem/1 var(--f-b);letter-spacing:.12em;text-transform:uppercase;color:var(--sun);margin-right:4px}
 /* bundle: frase de sugestão maior */
 @media(min-width:1000px){.bd-sug{font-size:.9rem;letter-spacing:.06em;white-space:normal}}
+/* nossos alunos: padrão com história em parágrafo */
+.al .al-l{margin-bottom:22px}
+.al__hist{margin:0;color:#d5eef2;font-size:1rem;line-height:1.65;max-width:58ch}
+/* rodapé: título do CTA com até 2 linhas em frases maiores */
+.ft2__title{max-width:32ch}
