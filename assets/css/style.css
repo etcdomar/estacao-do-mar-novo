@@ -2457,3 +2457,5 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 .al-f--b{transform:translateY(24px)}
 @media(max-width:860px){.al__fotos{height:260px}.al-f--b{transform:none}}
 .alx .crfirst__lead{max-width:none}
+.bd-parc{margin:8px 0 0;text-align:right;color:#e6fbfb;font-size:.92rem}
+.bd-parc b{color:var(--cyan)}
