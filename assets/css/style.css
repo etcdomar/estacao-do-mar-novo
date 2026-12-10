@@ -2459,3 +2459,12 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 .alx .crfirst__lead{max-width:none}
 .bd-parc{margin:8px 0 0;text-align:right;color:#e6fbfb;font-size:.92rem}
 .bd-parc b{color:var(--cyan)}
+.bd-cons{font-style:normal;font-size:.8rem;color:#9fd3dc;white-space:nowrap}
+.bd-nota{margin:6px 0 0;text-align:right;color:#9fd3dc;font-size:.8rem}
+.bd-art--2l{flex-direction:column;gap:4px;padding-top:10px}
+.bd-art__r{display:flex;justify-content:center}
+.bd-art__r .bd-art__i:first-child{margin-left:0}
+.bd-art--2l .bd-art__i{width:calc(min(80px,460px / var(--n)))}
+@media(max-width:600px){.bd-art--2l .bd-art__i{width:calc(min(64px,330px / var(--n)))}}
+.bd-art--2l{height:200px;padding-top:40px;justify-content:flex-start}
+@media(min-width:601px){.bd-art{height:200px}}
