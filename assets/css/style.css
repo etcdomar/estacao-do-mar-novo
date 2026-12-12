@@ -2526,3 +2526,8 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 .al__hist{margin:0;color:#d5eef2;font-size:1rem;line-height:1.65;max-width:58ch}
 /* rodapé: título do CTA com até 2 linhas em frases maiores */
 .ft2__title{max-width:32ch}
+/* capa: selfie da dupla à direita, sem texto nos rostos (só no computador) */
+@media(min-width:900px){
+  .slide--capa .slide__media picture{padding-left:34%;background:var(--abyss)}
+  .slide--capa .slide__media img{-webkit-mask:linear-gradient(90deg,transparent 0,#000 18%);mask:linear-gradient(90deg,transparent 0,#000 18%)}
+}
