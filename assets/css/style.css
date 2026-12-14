@@ -2566,3 +2566,58 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 @media(max-width:899px){.crbonus__selo{width:140px;height:140px;padding:0 10px}.crbonus__selo b{font-size:.8rem}.crbonus__selo small{font-size:.58rem}}
 .crbonus__selo small{white-space:nowrap;letter-spacing:.04em;font-size:.66rem}
 @media(max-width:899px){.crbonus__selo small{font-size:.54rem}}
+
+/* ===== CELULAR: check-up geral (dez/2026) ===== */
+@media(max-width:899px){
+  /* menu: itens principais viram botões largos com seta, para ficar claro que são clicáveis */
+  .menu__grid{gap:18px}
+  .menu__g>a{justify-content:space-between;gap:12px;min-height:56px;font-size:clamp(.84rem,3.9vw,1.05rem);letter-spacing:.01em;padding:0 10px 0 18px;border-radius:16px;background:linear-gradient(100deg,rgba(255,255,255,.13),rgba(255,255,255,.05));border:1px solid rgba(255,255,255,.22);box-shadow:0 10px 24px -16px rgba(0,0,0,.8)}
+  .menu__g>a::after{content:"";flex:none;width:36px;height:36px;border-radius:50%;background:var(--sun) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12h13M13 6l6 6-6 6' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
+  .menu__g>a:active{background:rgba(255,122,26,.22);border-color:var(--sun)}
+  .menu__g>a[aria-current="page"]{border-color:var(--sun)}
+  .menu__sub{margin:10px 0 2px 14px;padding-left:14px;border-left:2px solid rgba(255,255,255,.16)}
+  .menu__sub a{min-height:40px;padding:0 14px;font-size:.82rem;background:none}
+
+  /* capa: setas + bolinhas cabem na tela */
+  .hero__ctrl{left:var(--pad);right:var(--pad);justify-content:space-between;gap:0}
+
+
+  /* cartões de curso: mostram a arte inteira (sem cortar o nome do curso) */
+  .cgrid .card,.cgrid .card.c-t,.cgrid .card--feat,.cgrid .card.c-t:last-child{aspect-ratio:1000/635!important}
+  .cgrid .card img{object-fit:cover;object-position:0 50%}
+
+  /* banana boat: título e botão do grupo não podem passar da tela */
+  .bnx__h{white-space:normal}
+  .bnx .btn{white-space:normal;text-align:center;max-width:100%}
+
+  /* suporte à pesquisa: margem lateral e foto pequena dentro da tela */
+  .pqfirst .qsci__g{padding:0 var(--pad)}
+  .qsci__b{right:0}
+
+  /* preços não quebram no meio (R$ numa linha, valor na outra) */
+  .lj-pr b,.lj-pr s,.bd-ft__l s{white-space:nowrap}
+}
+
+/* ===== slides novos da capa: Abrolhos (2º) e Clube de mergulho (5º) ===== */
+@media(min-width:900px){
+  /* foto aberta na tela toda, escurecendo só um pouco atrás do texto */
+  .slide--abr .slide__media::after,.slide--clube .slide__media::after{background:linear-gradient(90deg,rgba(2,19,28,.88) 0,rgba(2,19,28,.55) 38%,rgba(2,19,28,0) 70%),linear-gradient(0deg,var(--abyss) 0,rgba(2,19,28,0) 22%),linear-gradient(180deg,rgba(2,19,28,.55),rgba(2,19,28,0) 20%)}
+  /* fade leve igual ao Banana boat: fundo escuro só atrás do texto */
+  .slide--abr .slide__media picture,.slide--clube .slide__media picture{padding-left:11%;background:var(--abyss)}
+  .slide--abr .slide__media img,.slide--clube .slide__media img{-webkit-mask:linear-gradient(90deg,transparent 0,#000 14%);mask:linear-gradient(90deg,transparent 0,#000 14%)}
+  .slide--abr .slide__txt,.slide--clube .slide__txt{max-width:calc(470px + var(--side))}
+  .slide--abr .slide__title,.slide--clube .slide__title{font-size:min(clamp(2.2rem,3.8vw,3.4rem),6.2svh)}
+  .slide--abr .slide__txt,.slide--clube .slide__txt{text-shadow:0 2px 14px rgba(2,19,28,.7)}
+  .slide--clube .slide__txt{max-width:calc(440px + var(--side))}
+}
+@media(max-width:899px){
+  .hero__ctrl .dots button{width:27px}
+}
+
+/* Abrolhos: botão azul "Ver o roteiro completo" embaixo do laranja */
+.slide--abr .slide__row{display:grid;justify-content:start;max-width:100%}
+.slide--abr .slide__row .btn{justify-content:center}
+
+/* Clube: foto um pouco mais pra direita para o texto não cobrir a galera */
+@media(min-width:900px){.slide--clube .slide__media picture{padding-left:21%}}
+@media(max-width:899px){.slide--abr .slide__row{justify-content:stretch;grid-template-columns:minmax(0,1fr)}.slide--abr .slide__row .btn{width:100%;min-width:0}.slide--abr .slide__row .btn{white-space:normal;text-align:center;padding-inline:1em}}
