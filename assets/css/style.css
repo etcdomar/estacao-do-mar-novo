@@ -2531,3 +2531,38 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
   .slide--capa .slide__media picture{padding-left:34%;background:var(--abyss)}
   .slide--capa .slide__media img{-webkit-mask:linear-gradient(90deg,transparent 0,#000 18%);mask:linear-gradient(90deg,transparent 0,#000 18%)}
 }
+/* OWD: destaque do desconto na Laje */
+.crbonus>p.crbonus__off{display:inline-block;margin:4px 0 2px;padding:12px 18px;border-radius:16px;border:1px solid rgba(255,154,71,.55);background:rgba(255,122,26,.14);color:#fff;max-width:62ch}
+.crbonus__off b{color:var(--sun2)}
+.crbonus:has(.crbonus__off)>p:not(.eyebrow){max-width:72ch}
+/* OWD: laranja igual ao título "Open Water Diver" em toda a página */
+.pg-owd{--sun2:var(--sun)}
+.pg-owd .crbonus{border-color:rgba(255,122,26,.55)}
+.pg-owd .crbonus>p.crbonus__off{border-color:rgba(255,122,26,.75);background:rgba(255,122,26,.16)}
+.pg-owd .crbonus__off b{display:block;margin-top:4px;font-size:1.12rem;color:var(--sun)}
+/* OWD bônus: subtítulo maior */
+.crbonus .eyebrow{font-size:clamp(.85rem,1.1vw,1rem);letter-spacing:.16em}
+/* OWD bônus: carrossel de fotos da Laje no fundo (troca sozinho) */
+.crbonus__bg{position:absolute;inset:0;z-index:-2;overflow:hidden;background:#02131c}
+.crbonus__bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%;opacity:0;animation:crbonusFade 30s infinite}
+.crbonus__bg img.is-f{transform:scaleX(-1);object-position:40% 50%}
+.crbonus__bg img:nth-child(1){animation-delay:0s}
+.crbonus__bg img:nth-child(2){animation-delay:6s}
+.crbonus__bg img:nth-child(3){animation-delay:12s}
+.crbonus__bg img:nth-child(4){animation-delay:18s}
+.crbonus__bg img:nth-child(5){animation-delay:24s}
+@keyframes crbonusFade{0%{opacity:0}5%{opacity:1}20%{opacity:1}25%{opacity:0}100%{opacity:0}}
+.crbonus:has(.crbonus__bg)::after{background:linear-gradient(90deg,rgba(2,19,28,.93) 0,rgba(2,19,28,.74) 42%,rgba(2,19,28,.2) 75%,rgba(2,19,28,0))}
+@media(prefers-reduced-motion:reduce){.crbonus__bg img{animation:none}.crbonus__bg img:first-child{opacity:1}}
+.pg-owd .crbonus>p.crbonus__off{max-width:min(100%,620px);text-wrap:balance}
+/* OWD bônus: selo "Equipe Estação do Mar recomenda" (igual ao do PDF) e botão mais perto do texto */
+.crbonus__selo{position:absolute;right:clamp(22px,4vw,56px);bottom:clamp(22px,4vw,52px);width:168px;height:168px;border-radius:50%;background:var(--sun);color:#02131c;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:4px solid #fff;transform:rotate(-8deg);box-shadow:0 18px 40px -16px rgba(0,0,0,.8);z-index:1}
+.crbonus__selo small{font:800 .72rem/1.3 var(--f-d);letter-spacing:.1em;text-transform:uppercase}
+.crbonus__selo b{font:900 1.22rem/1 var(--f-d);margin-top:8px;text-transform:uppercase;letter-spacing:.02em}
+.pg-owd .crbonus .clx__b{margin-top:-6px!important}
+@media(max-width:899px){.crbonus__selo{position:relative;right:auto;bottom:auto;width:132px;height:132px;justify-self:end;margin-top:-8px}.crbonus__selo b{font-size:1rem}.crbonus__selo small{font-size:.62rem}}
+.crbonus__selo{width:176px;height:176px;padding:0 14px}
+.crbonus__selo b{font-size:1rem;letter-spacing:0}
+@media(max-width:899px){.crbonus__selo{width:140px;height:140px;padding:0 10px}.crbonus__selo b{font-size:.8rem}.crbonus__selo small{font-size:.58rem}}
+.crbonus__selo small{white-space:nowrap;letter-spacing:.04em;font-size:.66rem}
+@media(max-width:899px){.crbonus__selo small{font-size:.54rem}}
